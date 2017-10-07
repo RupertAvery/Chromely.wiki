@@ -1,9 +1,9 @@
-### Base CefGlue/Chromium Version
+### Note
+Base CefGlue/Chromium Version
 CefGlue: 59.0.3071.109
 CEF:3.3071.1644.g408afd1
 Chromium: 59.0.3071.109
 
-### Demos
 Demos are located at: [Chromely.Demos](https://github.com/mattkol/Chromely/tree/master/Demos).
 To run the Demo:
 1. Downlaod all files at [CefGlue Demo](https://github.com/mattkol/Chromely/tree/master/Demos/CefGlueWin64) or  [CefSharp Demo](https://github.com/mattkol/Chromely/tree/master/Demos/CefSharpWin64).
