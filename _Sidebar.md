@@ -1,8 +1,8 @@
 **Chromely**
 
 * [Getting Started](Getting-Started)
-* [CefGlue](Request-Types)
-* [CefSharp](Request-Options)
-* [Features](Request-Options)
-* [Infrastructure](Response)
+* [CefGlue](CefGlue)
+* [CefSharp](CefSharp)
+* [Features](Features)
+* [Infrastructure](Infrastructure)
 * [Demos](Demos)
