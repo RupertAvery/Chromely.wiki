@@ -10,7 +10,7 @@ CefLogSeverity - Cef log severity
 CefLogFile - Cef log file
 
 Use default logger or set a new one
-Use default container or set a new one
+Use default IOC container or set a new one
 Registration of custom url schemes
 Registration of external url schemes
 Registration of custom scheme handlers
@@ -30,16 +30,16 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .UseDefaultLogger("logs\\chromely_new.log", true)
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
-A new container can be set prior to setting the configuration object or set passing via constructor (create). *** This must be done prior to other registrations otherwise the default container will kick in during these registrations and will be lost (invalid). ONLY one container is required.
+A new IOC container can be set prior to setting the configuration object or set passing via constructor (create). *** This must be done prior to other registrations otherwise the default container will kick in during these registrations and will be lost (invalid). ONLY one IOC container is required.
 
 ````csharp
-// The container must implement the IChromelyContainer interface.
+// The IOC container must implement the IChromelyContainer interface.
 IChromelyContainer newContainer = new CustomContainer();
 IoC.Container = newContainer;
 ````
 Or:
 ````csharp
-// The container must implement the IChromelyContainer interface.
+// The IOC container must implement the IChromelyContainer interface.
 IChromelyContainer newContainer = new CustomContainer();
 ChromelyConfiguration config = ChromelyConfiguration()
                               .Create(newContainer)
