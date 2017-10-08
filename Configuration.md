@@ -77,5 +77,6 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .RegisterCustomrUrlScheme("http", "chromely.com")
                               .RegisterCustomrUrlScheme("test", "test.com")
                               .RegisterExternaleUrlScheme("https", "google.com")
+                              .RegisterExternaleUrlScheme("https", "https://github.com/mattkol/Chromely")
                               .....
 ````
