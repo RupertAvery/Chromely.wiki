@@ -33,13 +33,13 @@ ChromelyConfiguration config = ChromelyConfiguration
 A new container can be set prior to setting the configuration object or set passing via constructor (create).
 ````csharp
 // The container must implement the IChromelyContainer interface.
-IChromelyContainer newContainer = new CustomContainer()
+IChromelyContainer newContainer = new CustomContainer();
 IoC.Container = newContainer;
 ````
 Or:
 ````csharp
 // The container must implement the IChromelyContainer interface.
-IChromelyContainer newContainer = new CustomContainer()
+IChromelyContainer newContainer = new CustomContainer();
 ChromelyConfiguration config = ChromelyConfiguration()
                               .Create(newContainer)
                               .WithCefAppArgs(args)
