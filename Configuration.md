@@ -80,3 +80,15 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .RegisterExternaleUrlScheme("https", "https://github.com/mattkol/Chromely")
                               .....
 ````
+#### How to register custom scheme handlers
+For more on custom scheme handling registration see - [Custom Scheme Handling](https://github.com/mattkol/Chromely/wiki/Custom-Scheme-Handling).
+
+One or more custom scheme handlers can be registered with:
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration()
+                              .Create()
+                              .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory())
+                              .RegisterSchemeHandler("http", "chromely2.com", new CustomSchemeHandlerFactory())
+                              .....
+````
