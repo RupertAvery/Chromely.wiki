@@ -7,7 +7,7 @@ Chromely Restful representations are these formats
 * JSObjects - /controller/action
 * All responses are assumed (Json). But this can be changed custom handlers and JSObjects.
 
-For both, the route path - /controller/action - must be mapped to a resource.
+For both, the route path - /controller/action - must be mapped to [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs). Each [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs) has a mapping of the required resource. 
 
 To achieve this, the developer must:
 * Implement a "Controller" class. The class must inherit the abstract class - [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs)
