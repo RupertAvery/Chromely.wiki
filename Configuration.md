@@ -30,6 +30,27 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .UseDefaultLogger("logs\\chromely_new.log", true)
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
+#### How to set new logger (or use default)
+Chromely provides a simple default logger. This can be set in the configuration. The default file can be changed and also if the logs can also be written to the console.
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration
+                              .Create()
+                              .....
+                              .UseDefaultLogger("logs\\chromely_new.log", true)
+                              ....
+````
+A new logger (of type [IChromelyLogger](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/IChromelyLogger.cs)) can be set.
+
+````csharp
+IChromelyLogger logger = new NewLogger();
+ChromelyConfiguration config = ChromelyConfiguration
+                              .Create()
+                               ....
+                              .WithLogger(logger)
+                              ....
+````
+#### How to set new IOC Container
 A new IOC container (of type [IChromelyContainer](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/IChromelyContainer.cs)) can be set prior to setting the configuration object or set passing via constructor (create). *** This must be done prior to other registrations otherwise the default container will kick in during these registrations and will be lost (invalid). ONLY one IOC container is required.
 
 ````csharp
@@ -43,11 +64,18 @@ Or:
 IChromelyContainer newContainer = new CustomContainer();
 ChromelyConfiguration config = ChromelyConfiguration()
                               .Create(newContainer)
-                              .WithCefAppArgs(args)
-                              .WithCefHostSize(1200, 900)
-                              .WithCefLogFile("logs\\chromely.cef_new.log")
-                              .WithCefStartUrl(startUrl)
-                              .WithCefLogSeverity(LogSeverity.Info)
-                              .UseDefaultLogger("logs\\chromely_new.log", true)
-                              .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
+                              .....
+````
+#### How to register custom url schemes
+Custom url schemes can be just custom (can be used as developer pleases) or custom external urls. External urls are urls opened by the default browser - externally to Chromely (e.g - www.google.com). 
+For more on external url registration see - [External Url Registration](https://github.com/mattkol/Chromely/wiki/External-Url-Registration).
+One or more custom url schemes can be registered with:
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration()
+                              .Create(newContainer)
+                              .RegisterCustomrUrlScheme("http", "chromely.com")
+                              .RegisterCustomrUrlScheme("test", "test.com")
+                              .RegisterExternaleUrlScheme("https", "google.com")
+                              .....
 ````
