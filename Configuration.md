@@ -73,7 +73,7 @@ One or more custom url schemes can be registered with:
 
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration()
-                              .Create(newContainer)
+                              .Create()
                               .RegisterCustomrUrlScheme("http", "chromely.com")
                               .RegisterCustomrUrlScheme("test", "test.com")
                               .RegisterExternaleUrlScheme("https", "google.com")
