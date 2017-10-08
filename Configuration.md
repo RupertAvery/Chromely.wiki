@@ -10,9 +10,9 @@ CefLogSeverity - Cef log severity
 CefLogFile - Cef log file
 
 Use default logger or set a new one
-[Registration of custom url schemes](Custom-Scheme-Handling)
+[Registration of custom url schemes](https://github.com/mattkol/Chromely/wiki/Custom-Scheme-Handling)
 [Registration of external url schemes](External-Url-Registration)
-[Registration of custom scheme handlers](Custom-Scheme-Handling)
+[Registration of custom scheme handlers](https://github.com/mattkol/Chromely/wiki/Custom-Scheme-Handling)
 [Registration of custom Javascript objects](Custom-Javascript-Object)
 ```
 [ChromelyConfiguration](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/ChromelyConfiguration.cs) is fluently set.
