@@ -30,3 +30,23 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .UseDefaultLogger("logs\\chromely_new.log", true)
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
+A new container can be set prior to setting the configuration object or set passing via constructor (create).
+````csharp
+// The container must implement the IChromelyContainer interface.
+IChromelyContainer newContainer = new CustomContainer()
+IoC.Container = newContainer;
+````
+Or:
+````csharp
+// The container must implement the IChromelyContainer interface.
+IChromelyContainer newContainer = new CustomContainer()
+ChromelyConfiguration config = ChromelyConfiguration()
+                              .Create(newContainer)
+                              .WithCefAppArgs(args)
+                              .WithCefHostSize(1200, 900)
+                              .WithCefLogFile("logs\\chromely.cef_new.log")
+                              .WithCefStartUrl(startUrl)
+                              .WithCefLogSeverity(LogSeverity.Info)
+                              .UseDefaultLogger("logs\\chromely_new.log", true)
+                              .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
+````
