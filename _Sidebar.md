@@ -9,4 +9,5 @@
 * [Restful Resources](Restful-Resources)
 * [Custom Scheme Handling](Custom-Scheme-Handling)
 * [Custom Javascript Object](Custom-Javascript-Object)
+* [External Url Registration](External-Url-Registration)
 * [Demos](Demos)
