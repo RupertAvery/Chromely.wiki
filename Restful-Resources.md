@@ -1,1 +1,70 @@
-Restful Resources
+Chromely resources are access using using Restful URL.
+
+Both Ajax HTTP/XHR requests and .NET/Javascript integrated bound objects (JSObjects) are based on same Restful framework.
+
+Chromely Restful representations are these formats
+* HTTP/XHR - scheme://domain/controller/action
+* JSObjects - /controller/action
+* All responses are assumed (Json). But this can be changed custom handlers and JSObjects.
+
+For both, the route path - /controller/action - must be mapped to a resource.
+
+To achieve this, the developer must:
+* Implement a "Controller" class. The class must inherit the abstract class - [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs)
+* Register all assemblies where  [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs) classes are implemented. This can include current executing assembly.
+* Register custom scheme handlers that have the required schemes and domains.
+* Implement the HTTP/XHR or bound the JSObjects in the [UI](https://github.com/mattkol/Chromely/blob/master/src/Demos/Chromely.CefGlue.Winapi.Demo/Views/chromely.html).
+
+A typical  [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs) implementation will be like: **** Remember the [ControllerProperty](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ControllerPropertyAttribute.cs) so the [assembly scanner](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/RouteScanner.cs) can discover it.
+
+````csharp
+[ControllerProperty(Name = "DemoController", Route = "democontroller")]
+public class DemoController : ChromelyController
+{
+  public DemoController()
+  {
+    RegisterGetRequest("/democontroller/movies", GetMovies);
+    RegisterPostRequest("/democontroller/savemovies", SaveMovies);
+  }
+}
+
+Where:
+Paths: /democontroller/movies (GET)
+       /democontroller/savemovies (POST)
+
+Resources: GetMovies
+           SaveMovies
+````
+
+A sample HTTP/XHR GET request in the UI will be:
+
+````csharp
+var http = new XMLHttpRequest();
+var url = "http://chromely.com/democontroller/movies";
+http.open("GET", url, true);
+http.onreadystatechange = function () {
+if (http.readyState == 4 && http.status == 200) {
+     var jsonData = JSON.parse(http.responseText);
+         ...... process response
+      }
+}
+http.send();
+````
+
+A sample JSObjects GET request in the UI will be:
+
+````csharp
+function callbackBoundObjectResult(res) {
+    var jsonData = JSON.parse(res.ResponseText);
+    if (jsonData.ReadyState == 4 && jsonData.Status == 200) {
+        .... process response
+    }
+}
+
+function boundObjectRun() {
+      boundControllerAsync.getJson("/democontroller/movies", null, callbackBoundObjectResult);
+}
+
+Where:
+   Callback function: callbackBoundObjectResult 
+````
