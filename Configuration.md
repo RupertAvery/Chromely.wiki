@@ -74,6 +74,7 @@ One or more custom url schemes can be registered with:
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration()
                               .Create()
+                              ....
                               .RegisterCustomrUrlScheme("http", "chromely.com")
                               .RegisterCustomrUrlScheme("test", "test.com")
                               .RegisterExternaleUrlScheme("https", "google.com")
@@ -88,7 +89,21 @@ One or more custom scheme handlers can be registered with:
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration()
                               .Create()
+                              ....
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory())
                               .RegisterSchemeHandler("http", "chromely2.com", new CustomSchemeHandlerFactory())
+                              .....
+````
+#### How to register custom Javascript objects (Only CefSharp apps)
+For more on custom Javascript objects registration see - [Custom Javascript Object](https://github.com/mattkol/Chromely/wiki/Custom-Javascript-Object).
+
+One or more custom scheme handlers can be registered with:
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration()
+                              .Create()
+                              ....
+                              .RegisterJsHandler("boundControllerAsync", new CefSharpBoundObject(), null, true);
+                              .RegisterJsHandler("boundControllerAsync2", new NewCefSharpBoundObject(), null, true);
                               .....
 ````
