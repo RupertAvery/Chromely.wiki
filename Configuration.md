@@ -10,6 +10,7 @@ CefLogSeverity - Cef log severity
 CefLogFile - Cef log file
 
 Use default logger or set a new one
+Use default container or set a new one
 Registration of custom url schemes
 Registration of external url schemes
 Registration of custom scheme handlers
