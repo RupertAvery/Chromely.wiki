@@ -30,7 +30,8 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .UseDefaultLogger("logs\\chromely_new.log", true)
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
-A new container can be set prior to setting the configuration object or set passing via constructor (create).
+A new container can be set prior to setting the configuration object or set passing via constructor (create). *** This must be done prior to other registrations otherwise the default container will kick in during these registrations and will be lost (invalid).
+
 ````csharp
 // The container must implement the IChromelyContainer interface.
 IChromelyContainer newContainer = new CustomContainer();
