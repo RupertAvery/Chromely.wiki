@@ -31,6 +31,10 @@ class Program
      }
   }
 }
+- Creates Chromely window of size 1000 x 600 pixels.
+- Sets the window title to "chromely"
+- Sets start url to "www.google.com"
+- Centers the window 
 ````
 
 9. Build the project.
