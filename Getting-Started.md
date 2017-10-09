@@ -11,7 +11,7 @@ To build a Chromely application, the following are required:
 
 *** Please see more info on packages below on Chromely libraries. All Chromely packages can be downloaded [here](https://github.com/mattkol/Chromely/tree/master/binaries).
 
-To learn about how to build specfic applications:
+To learn more about how to build specific applications:
 
 * [Getting Started - CefGlue Winapi](Getting-Started-CefGlue-Winapi)
 * [Getting Started - CefSharp Winapi](Getting-Started-CefSharp-Winapi)
