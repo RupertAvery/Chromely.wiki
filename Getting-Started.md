@@ -7,7 +7,7 @@ To build a Chromely application, the following are required:
 * [WinApi](https://github.com/prasannavl/WinApi) on Nuget if building Windows applications.
 * Chromely.Core library.
 * Chromely.CefGlue.Winapi, Chromely.CefSharp.Winapi or Chromely.CefGlue.Gtk ( depending on what application is being built).
-* Appropriate Cef binaries - either Windows or Linux from Cef [download page](http://opensource.spotify.com/cefbuilds/index.html).
+* Appropriate Cef binaries - either Windows or Linux, x32 or x64 from Cef [download page](http://opensource.spotify.com/cefbuilds/index.html).
 
 *** Please see more info on packages below on Chromely libraries.  All Chromely packages can be downloaded [here](https://github.com/mattkol/Chromely/tree/master/binaries).
 
