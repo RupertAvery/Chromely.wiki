@@ -18,7 +18,7 @@ To learn more about how to build specific applications:
 * [Getting Started - CefGlue Gtk](Getting-Started-CefGlue-Gtk)
 
 
-#### Packages
+#### Chromely Packages
 | Project | Framework| Comment |
 | :---         |     :---      | :--- |
 | Chromely.Unofficial.CefGlue.NetStd   | .NET Standard    | *** Unofficial port of Xilium.CefGlue. Available on [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/).    |
