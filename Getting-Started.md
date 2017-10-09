@@ -1,14 +1,15 @@
 Chromely is a lightweight framework for building HTML5 Desktop applications using embedded chromium (Cef) via CefGlue or CefSharp using native GUI APIs.
 
 To build a Chromely application, the following are required:
-* Visual Studio - 2017 (and higher) is preferred for ease use of .NET Standard libraries.
-* CefGlue or CefSharp Nuget libraries. For CefGlue Linux application CefGlue must be a .NET Standard or .NET Core library. Chromely.Unofficial.CefGlue.NetStd can be used for both Windows and Linux applications. Chromely.Unofficial.CefGlue.NetStd can be downloaded from here but also on Nuget.
-* WinApi on Nuget if building Windows applications.
+* Visual Studio - 2017 is preferred for ease use of .NET Standard libraries. Recent older versions like 2015 too should work.
+* For CefSharp applications - CefSharp Nuget packages. Chromely targets native GUI APIs, so CefSharp.Common should be sufficient. Unless, this is changed, required Cef shared libraries and files will also be added to the project from Nuget.
+* For CefGlue applications - CefGlue Nuget packages. For CefGlue Linux applications, CefGlue packages must be a .NET Standard or .NET Core library. Chromely.Unofficial.CefGlue.NetStd can be used for both Windows and Linux applications. Chromely.Unofficial.CefGlue.NetStd can be downloaded from [here](https://github.com/mattkol/Chromely/tree/master/binaries) but also on Nuget.
+* [WinApi](https://github.com/prasannavl/WinApi) on Nuget if building Windows applications.
 * Chromely.Core library.
 * Chromely.CefGlue.Winapi, Chromely.CefSharp.Winapi or Chromely.CefGlue.Gtk ( depending on what application is being built).
-* Appropriate Cef binaries - either Windows or Linux
+* Appropriate Cef binaries - either Windows or Linux from Cef [download page](http://opensource.spotify.com/cefbuilds/index.html).
 
-*** Please see more info on packages below on Chromely libraries.
+*** Please see more info on packages below on Chromely libraries. All Chromely packages can be downloaded [here](https://github.com/mattkol/Chromely/tree/master/binaries).
 
 To learn about how to build specfic applications:
 
