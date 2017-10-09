@@ -34,7 +34,9 @@ class Program
 ````
 
 9. Build the project.
-10. Download x64 Cef binaries from Cef [download page](http://opensource.spotify.com/cefbuilds/index.html).
+10. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59.
+    * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
+    * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
 11. Run the built exe file.
 12. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started.png)
