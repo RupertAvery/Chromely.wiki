@@ -1,5 +1,5 @@
 ### Creating .NET CefGlue Applications
-1. Create .NET Core Console Application
+1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
 4. Add Chromely.Unofficial.CefGlue.NetStd from Nuget. (A warning may show, if this happens unload the project and reload.) 
