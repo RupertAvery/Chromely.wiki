@@ -97,7 +97,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
 #### How to register custom Javascript objects (Only CefSharp apps)
 For more on custom Javascript objects registration see - [Custom Javascript Object](https://github.com/mattkol/Chromely/wiki/Custom-Javascript-Object).
 
-One or more custom scheme handlers can be registered with:
+One or more custom Javascript objects can be registered with:
 
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration()
@@ -105,5 +105,21 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               ....
                               .RegisterJsHandler("boundControllerAsync", new CefSharpBoundObject(), null, true);
                               .RegisterJsHandler("boundControllerAsync2", new NewCefSharpBoundObject(), null, true);
+                              .....
+````
+
+#### How to register generic message router handlers (Only CefGlue apps)
+For more on generic message router handlers registration see - [Generic Message Routing](https://github.com/mattkol/Chromely/wiki/Generic-Message-Routing).
+
+One or more generic message router handlers can be registered with:
+
+**** If no object is registered, the default [Handler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueMessageRouterHandler.cs) will be used. 
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration()
+                              .Create()
+                              ....
+                              .RegisterMessageRouterHandler(new NewMessageRouter());
+                              .RegisterMessageRouterHandler(new NewMessageRouter2());
                               .....
 ````
