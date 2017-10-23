@@ -1,6 +1,6 @@
 Chromely resources are accessed using using Restful URLs.
 
-Both Ajax HTTP/XHR requests, .NET/Javascript integrated bound objects (JSObjects) and Generic Message Routing object (CefQuery) are based on same Restful framework and can access same resources.
+Both both app types Ajax HTTP/XHR requests, .NET/Javascript integrated bound objects (JSObjects) and Generic Message Routing object (CefQuery) are based on same Restful framework and can access same resources.
 
 Chromely Restful representations are these formats
 * HTTP/XHR - scheme://domain/controller/action
@@ -8,13 +8,13 @@ Chromely Restful representations are these formats
 * CefQuery - /controller/action
 * All responses are assumed (Json). But this can be changed in custom handlers and JSObjects.
 
-For both, Ajax and JSObject requests, the route path - /controller/action - must be registered and mapped to a [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs). Each [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs) has a mapping of the required resource. 
+For Ajax, JSObject and CefQuery requests, the route path - /controller/action - must be registered and mapped to a [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs). Each [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs) has a mapping of the required resource. 
 
 To achieve this, the developer must:
 * Implement a "Controller" class. The class must inherit the abstract class - [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs)
 implemented. This can include current executing assembly.
 * Register custom scheme handlers that have the required schemes and domains or JSObjects.
-* Implement the HTTP/XHR or bound the JSObjects in the [UI](https://github.com/mattkol/Chromely/blob/master/src/Demos/Chromely.CefGlue.Winapi.Demo/Views/chromely.html).
+* Implement the HTTP/XHR, the JSObjects or CefQuery in the [UI](https://github.com/mattkol/Chromely/blob/master/src/Demos/Chromely.CefGlue.Winapi.Demo/Views/chromely.html)/[UI](https://github.com/mattkol/Chromely/blob/master/src/Demos/Chromely.CefSharp.Winapi.Demo/Views/chromely.html).
 * Register all assemblies where [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs) classes are 
 
 A typical [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs) implementation will be like: **** Remember the [ControllerProperty](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ControllerPropertyAttribute.cs) so the [assembly scanner](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/RouteScanner.cs) can discover it.
@@ -40,7 +40,7 @@ Resources: GetMovies
 
 A sample HTTP/XHR GET request in the UI will be:
 
-````csharp
+````javascript
 var http = new XMLHttpRequest();
 var url = "http://chromely.com/democontroller/movies";
 http.open("GET", url, true);
@@ -55,7 +55,7 @@ http.send();
 
 A sample JSObjects GET request in the UI will be:
 
-````csharp
+````javascript
 function callbackBoundObjectResult(res) {
     var jsonData = JSON.parse(res.ResponseText);
     if (jsonData.ReadyState == 4 && jsonData.Status == 200) {
@@ -69,4 +69,35 @@ function boundObjectRun() {
 
 Where:
    Callback function: callbackBoundObjectResult 
+````
+
+
+A sample CefQuery GET request in the UI will be:
+
+````javascript
+function messageRouterResult(response) {
+            var jsonData = JSON.parse(response);
+            if (jsonData.ReadyState == 4 && jsonData.Status == 200) {
+                   .... process response
+            }
+        }
+
+ function messageRouterRun() {
+            var request = {
+                "method": "GET",
+                "url": "/democontroller/movies",
+                "parameters": null,
+                "postData": null,
+            };
+            window.cefQuery({
+                request: JSON.stringify(request),
+                onSuccess: function (response) {
+                    messageRouterResult(response);
+                }, onFailure: function (err, msg) {
+                    console.log(err, msg);
+                }
+            });
+        }
+Where:
+   On success callback function: messageRouterResult 
 ````
