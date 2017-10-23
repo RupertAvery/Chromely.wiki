@@ -1,6 +1,6 @@
 Chromely resources are accessed using using Restful URLs.
 
-Both Ajax HTTP/XHR requests,.NET/Javascript integrated bound objects (JSObjects) and Generic Message Routing object (CefQuery) are based on same Restful framework and can access same resources.
+Both Ajax HTTP/XHR requests, .NET/Javascript integrated bound objects (JSObjects) and Generic Message Routing object (CefQuery) are based on same Restful framework and can access same resources.
 
 Chromely Restful representations are these formats
 * HTTP/XHR - scheme://domain/controller/action
