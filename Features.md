@@ -6,5 +6,6 @@ The following features are used to achieve these objectives.
 * [Restful Resources](Restful-Resources)
 * [Custom Scheme Handling](Custom-Scheme-Handling)
 * [Custom Javascript Object](Custom-Javascript-Object)
+* [Generic Message Routing](Generic-Message-Routing)
 * [External Url Registration](External-Url-Registration)
 
