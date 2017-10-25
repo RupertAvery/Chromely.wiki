@@ -5,7 +5,7 @@ The following features are used to achieve these objectives.
 * [Configuration](Configuration)
 * [Restful Resources](Restful-Resources)
 * [Custom Scheme Handling](Custom-Scheme-Handling)
-* [Custom Javascript Object](Custom-Javascript-Object)
+* [Expose .NET class to JavaScript](Expose-.NET-class-to-JavaScript)
 * [Generic Message Routing](Generic-Message-Routing)
 * [External Url Registration](External-Url-Registration)
 
