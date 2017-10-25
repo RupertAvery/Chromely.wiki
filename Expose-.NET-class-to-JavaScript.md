@@ -1,0 +1,1 @@
+Expose .NET class to JavaScript
