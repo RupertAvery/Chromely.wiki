@@ -23,8 +23,8 @@ http://chromely.com/democontroller/movies
 - where: 
   - scheme name - http
   -  domain name - chromely.com
-  -  controller  - democintroller
-  - action      - movies
+  -  controller  - democontroller
+  - action  - movies
 
 The route path "democontroller/movies" must be registered and map to a route resource. For more info please check - [Restful Resources](https://github.com/mattkol/Chromely/wiki/Restful-Resources)
 
