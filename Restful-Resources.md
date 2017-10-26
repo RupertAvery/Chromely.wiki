@@ -1,14 +1,14 @@
 Chromely resources are accessed using using Restful URLs.
 
-Both both app types Ajax HTTP/XHR requests, .NET/Javascript integrated bound objects (JSObjects) and Generic Message Routing object (CefQuery) are based on same Restful framework and can access same resources.
+Both both app types Ajax HTTP/XHR requests, .NET/Javascript integrated bound objects (JSObjects) and Generic Message Routing object (cefQuery) are based on same Restful framework and can access same resources.
 
 Chromely Restful representations are these formats
 * HTTP/XHR - scheme://domain/controller/action
 * JSObjects - /controller/action
-* CefQuery - /controller/action
+* cefQuery - /controller/action
 * All responses are assumed (Json). But this can be changed in custom handlers and JSObjects.
 
-For Ajax, JSObject and CefQuery requests, the route path - /controller/action - must be registered and mapped to a [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs). Each [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs) has a mapping of the required resource. 
+For Ajax, JSObject and cefQuery requests, the route path - /controller/action - must be registered and mapped to a [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs). Each [Route](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/Route.cs) has a mapping of the required resource. 
 
 To achieve this, the developer must:
 * Implement a "Controller" class. The class must inherit the abstract class - [ChromelyController](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/RestfulService/ChromelyController.cs)
@@ -72,7 +72,7 @@ Where:
 ````
 
 
-A sample CefQuery GET request in the UI will be:
+A sample cefQuery GET request in the UI will be:
 
 ````javascript
 function messageRouterResult(response) {
