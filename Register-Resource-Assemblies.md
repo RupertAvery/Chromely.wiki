@@ -2,7 +2,7 @@ Chromely resources are accessed using using Restful URLs. These resources (servi
 
 A sample registration of current executing assembly and an external assembly can be found in the [Demos](https://github.com/mattkol/Chromely/tree/master/src/Demos). Service assembly registration requires:
 
-- Registration current assembly (if it includes resources).
+- Registration of current assembly (if it includes resources).
 - Registration of all external assemblies (that have resources defined).
 - Call ScanAssemblies
 
