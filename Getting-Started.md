@@ -25,3 +25,4 @@ To learn more about how to build specific applications:
 | Chromely.Core    | .NET Standard       |   The core library required to build either a Chromely CefSharp or Chromely CefGlue apps.    |
 | Chromely.CefGlue.Winapi    | .NET Standard        | Chromely CefGlue implementation library - this is in .NET Standard as it can be used in both .NET (Win) and .NET Core (Win, Linux)     |
 | Chromely.CefSharp.Winapi     | .NET       | Chromely CefSharp implementation is only for .NET     |
+| Chromely.CefGlue.Gtk    | .NET Standard        | Chromely CefGlue implementation library - this is in .NET Standard as it can be used in both .NET (Win) and .NET Core (Win, Linux)     |
