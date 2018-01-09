@@ -15,7 +15,7 @@ To learn more about how to build specific applications:
 
 * [Getting Started - CefGlue Winapi](Getting-Started-CefGlue-Winapi)
 * [Getting Started - CefSharp Winapi](Getting-Started-CefSharp-Winapi)
-* [Getting Started - CefGlue Gtk (Win)](Getting-Started-CefGlue-Gtk-Win)
+* [Getting Started - CefGlue Gtk (Win)](Getting-Started-CefGlue-Gtk-(Win))
 * [Getting Started - CefGlue Gtk (Linux)](Getting-Started-CefGlue-Gtk-(Linux))
 
 
