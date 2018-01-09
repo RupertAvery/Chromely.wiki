@@ -1,4 +1,4 @@
-### Creating .NET CefGlue Applications
+### Creating .NET CefGlue Applications (64-bit)
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
@@ -38,7 +38,7 @@ class Program
 ````
 
 9. Build the project.
-10. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59.
+10. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 (64-bit).
     * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
     * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
 11. Run the built exe file.
