@@ -1,11 +1,11 @@
-### Creating .NET CefSharp Applications
+### Creating .NET CefSharp Applications (64-bit)
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
 4. Install CefSharp Nuget package - "Install-Package CefSharp.Common -Version 57.0.0" (Newer version too can be used.)
    * This should add all the required CefSharp libraries and required Cef files.
    * If above is not done, try step 5 otherwise move to step 6.
-5. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 57.
+5. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 57 (64-bit).
     * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
     * Copy all files from /Resources to appropriate bin folder - where the project exe file is located. 
 6. You may have to Unload/Load project before CefSharp libraries can be visible as references in the project.
