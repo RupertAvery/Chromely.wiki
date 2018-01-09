@@ -41,5 +41,5 @@ class Program
 11. Download gtk binaries from [Mono Project](http://www.mono-project.com/download/) and copy necessary files to the bin folder.
 12. Run the built exe file.
 13. If successful the following will be shown:
-![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started.png)
+![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started_gtk.png)
 
