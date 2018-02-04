@@ -5,7 +5,11 @@ Chromely is a .NET/.NET Core HTML5 Chromium desktop framework. It is focused on 
 * [Features](Features)
 * [Infrastructure](Infrastructure)
 
+**Chromely + Angular 2+**
 
+* [Project Templates](Chromely-Angular-Template)
+* [CefGlue Angular](Chromely-Angular-CefGlue)
+* [CefSharp Angular](Chromely-Angular-CefSharp)
 
 
 
