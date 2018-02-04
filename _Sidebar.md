@@ -11,3 +11,9 @@
 * [Expose .NET class to JavaScript](Expose-.NET-class-to-JavaScript)
 * [Generic Message Routing](Generic-Message-Routing)
 * [External Url Registration](External-Url-Registration)
+
+**Chromely + Angular 2+**
+
+* [Project Templates](Chromely-Angular-Template)
+* [CefGlue Angular](Chromely-Angular-CefGlue)
+* [CefSharp Angular](Chromely-Angular-CefSharp)
