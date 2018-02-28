@@ -34,7 +34,7 @@ class Program
 ````
 
 8. Build the project.
-9. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 (32-bit)
+9. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (32-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
     * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
     * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
 10. Download gtk binaries from [Mono Project](http://www.mono-project.com/download/) and copy necessary files to the bin folder.
