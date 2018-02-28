@@ -4,7 +4,7 @@ To build a Chromely application, the following are required:
 * Visual Studio - 2017 is preferred for ease use of .NET Standard libraries. Recent older versions like 2015 too should work.
 * For CefSharp applications - CefSharp Nuget packages. Chromely targets native GUI APIs, so CefSharp.Common should be sufficient. Unless, this is changed, required Cef shared libraries and files will also be added to the project from Nuget.
 * For CefGlue applications - CefGlue Nuget packages. For CefGlue Linux applications, CefGlue packages must be a .NET Standard or .NET Core library. Chromely.Unofficial.CefGlue.NetStd can be used for both Windows and Linux applications. Chromely.Unofficial.CefGlue.NetStd can be downloaded from [here](https://github.com/mattkol/Chromely/tree/master/binaries) but also on [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/).
-* [WinApi](https://github.com/prasannavl/WinApi) on Nuget.
+* [WinApi](https://www.nuget.org/packages/WinApi) on Nuget.
 * Chromely.Core library.
 * Chromely.CefGlue.Winapi, Chromely.CefSharp.Winapi or Chromely.CefGlue.Gtk ( depending on what application is being built).
 * Appropriate Cef binaries - either Windows or Linux, x32 or x64 from Cef [download page](http://opensource.spotify.com/cefbuilds/index.html).
