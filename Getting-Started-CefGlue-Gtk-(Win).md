@@ -3,10 +3,9 @@
 2. Ensure that the build platform target is x86.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
 4. Add Chromely.Unofficial.CefGlue.NetStd from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/). (A warning may show, if this happens unload the project and reload.) 
-5. Add Winapi from [Nuget](https://www.nuget.org/packages/WinApi/). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
-6. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
-7. Add Chromely.CefGlue.Gtk.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
-8. Add the following code snippet to the Main function in Program.cs. 
+5. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
+6. Add Chromely.CefGlue.Gtk.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
+7. Add the following code snippet to the Main function in Program.cs. 
 ````csharp
 class Program
 {
@@ -34,12 +33,12 @@ class Program
 - Centers the window 
 ````
 
-9. Build the project.
-10. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 (32-bit)
+8. Build the project.
+9. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 (32-bit)
     * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
     * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
-11. Download gtk binaries from [Mono Project](http://www.mono-project.com/download/) and copy necessary files to the bin folder.
-12. Run the built exe file.
-13. If successful the following will be shown:
+10. Download gtk binaries from [Mono Project](http://www.mono-project.com/download/) and copy necessary files to the bin folder.
+11. Run the built exe file.
+12. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started_gtk.png)
 
