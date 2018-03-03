@@ -1,13 +1,17 @@
 ### Creating .NET Core CefGlue Applications (64-bit)
-1. Create .NET Console Application
+1. Create .NET Core Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
-4. Add Chromely.CefGlue.Winapi from [Nuget-beta](https://www.nuget.org/packages/Chromely.CefGlue.Winapi). (A warning may show, if this happens unload the project and reload.) 
+4. To ensure that all required dlls are built in the right bin folder, add the following to the project file:
+````csharp
+<CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+````
+5. Add Chromely.CefGlue.Winapi from [Nuget-beta](https://www.nuget.org/packages/Chromely.CefGlue.Winapi). (A warning may show, if this happens unload the project and reload.) 
   - Chromely.CefGlue.Winapi has following dependencies and should be verified
     * Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
     * Chromely.Unofficial.CefGlue.NetStd from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/).
     * Chromely.Core from [Nuget- beta](https://www.nuget.org/packages/Chromely.Core)
-5. Add the following code snippet to the Main function in Program.cs. 
+6. Add the following code snippet to the Main function in Program.cs. 
 ````csharp
 class Program
 {
@@ -38,11 +42,11 @@ class Program
 - Centers the window 
 ````
 
-6. Build the project.
-7. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
+7. Build the project.
+8. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
     * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
     * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
-8. Run the built exe file.
-9. If successful the following will be shown:
+9. Run the built exe file.
+10. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started.png)
 
