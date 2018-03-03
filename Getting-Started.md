@@ -14,6 +14,7 @@ To build a Chromely application, the following are required:
 To learn more about how to build specific applications:
 
 * [Getting Started - CefGlue Winapi](Getting-Started-CefGlue-Winapi)
+* [Getting Started - CefGlue Winapi (.Net Core)](Getting-Started-CefGlue-Winap-netCore)
 * [Getting Started - CefSharp Winapi](Getting-Started-CefSharp-Winapi)
 * [Getting Started - CefGlue Gtk (Win)](Getting-Started-CefGlue-Gtk-(Win))
 * [Getting Started - CefGlue Gtk (Linux)](Getting-Started-CefGlue-Gtk-(Linux))
