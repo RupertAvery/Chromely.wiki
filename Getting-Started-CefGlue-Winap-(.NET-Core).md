@@ -9,6 +9,7 @@
 5. Add Chromely.Unofficial.CefGlue.NetStd from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). (A warning may show, if this happens unload the project and reload.) 
 6. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 7. Add Chromely.CefGlue.Winapi.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries).
+8. Add Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
 8. Add the following code snippet to the Main function in Program.cs. 
 ````csharp
 class Program
