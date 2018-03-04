@@ -30,6 +30,31 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .UseDefaultLogger("logs\\chromely_new.log", true)
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
+
+#### How to additional CEF3 command line arguments
+Both CefSharp and CefGlue will be launched with common command line arguments. Extra arguments can be added.
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration
+                              .Create()
+                              .....
+                              .WithCommandLineArg("no-sandbox", "1")
+                              .WithCommandLineArg("device-scale-factor", "1")
+                              ....
+````
+
+#### How to add custom settings
+Both CefSharp and CefGlue will be launched with common setting properties. This can be overwritten by creating custom settings.
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration
+                              .Create()
+                              .....
+                              .WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, full_path_to_subprocess)
+                              .WithCustomSetting(CefSettingKeys.SingleProcess, true)
+                              ....
+````
+
 #### How to set new logger (or use default)
 Chromely provides a simple default logger. This can be set in the configuration. The default file can be changed and also if the logs can also be written to the console.
 
