@@ -15,10 +15,10 @@ class Program
 
       ChromelyConfiguration config = ChromelyConfiguration
                                     .Create()
-                                    .WithCefTitle("chromely")
-                                    .WithCefAppArgs(args)
-                                    .WithCefHostSize(1000, 600)
-                                    .WithCefStartUrl(startUrl);
+                                    .WithHostTitle("chromely")
+                                    .WithAppArgs(args)
+                                    .WithHostSize(1000, 600)
+                                    .WithStartUrl(startUrl);
 
      var factory = WinapiHostFactory.Init();
      using (var app = new CefGlueBrowserHost(config))
