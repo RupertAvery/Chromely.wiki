@@ -17,15 +17,15 @@ class Program
 
       ChromelyConfiguration config = ChromelyConfiguration
                                     .Create()
-                                    .WithAppArgs(args)
-                                    .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl);
+                                    .WitCefAppArgs(args)
+                                    .WithCefHostSize(1000, 600)
+                                    .WithCefStartUrl(startUrl);
 
      var factory = WinapiHostFactory.Init();
      using (var window = factory.CreateWindow(() => new CefGlueBrowserHost(config),
            "chromely", constructionParams: new FrameWindowConstructionParams()))
       {
-         window.SetSize(config.HostWidth, config.HostHeight);
+         window.SetSize(config.CefHostWidth, config.CefHostHeight);
          window.CenterToScreen();
          window.Show();
          return new EventLoop().Run(window);
