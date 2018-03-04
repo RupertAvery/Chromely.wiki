@@ -2,12 +2,12 @@ Most required Cef configuration is done via [ChromelyConfiguration](https://gith
 
 The followings are configured:
 ```
-CefAppArgs  - Cef app arguments
-CefStartUrl - Cef start url
-CefHostWidth - Cef start width
-CefHostHeight -  Cef start height
-CefLogSeverity - Cef log severity
-CefLogFile - Cef log file
+AppArgs  - Cef app arguments
+StartUrl - Cef start url
+HostWidth - Cef start width
+HostHeight -  Cef start height
+LogSeverity - Cef log severity
+LogFile - Cef log file
 
 Use default logger or set a new one
 Use default IOC container or set a new one
@@ -22,11 +22,11 @@ Sample [Configuration](https://github.com/mattkol/Chromely/blob/master/src/Demos
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration
                               .Create()
-                              .WithCefAppArgs(args)
-                              .WithCefHostSize(1200, 900)
-                              .WithCefLogFile("logs\\chromely.cef_new.log")
-                              .WithCefStartUrl(startUrl)
-                              .WithCefLogSeverity(LogSeverity.Info)
+                              .WithAppArgs(args)
+                              .WithHostSize(1200, 900)
+                              .WithLogFile("logs\\chromely.cef_new.log")
+                              .WithStartUrl(startUrl)
+                              .WithLogSeverity(LogSeverity.Info)
                               .UseDefaultLogger("logs\\chromely_new.log", true)
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
