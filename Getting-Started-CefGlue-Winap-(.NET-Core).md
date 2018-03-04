@@ -6,46 +6,55 @@
 ````csharp
 <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
 ````
-5. Add Chromely.Unofficial.CefGlue.NetStd from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). (A warning may show, if this happens unload the project and reload.) 
+5. Add Chromely.Unofficial.CefGlue.NetStd from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 6. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 7. Add Chromely.CefGlue.Winapi.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries).
-8. Add Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
-8. Add the following code snippet to the Main function in Program.cs. 
+8. Add Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.)
+9. After adding the references, a warning may show, if this happens unload the project and reload.
+10. Add the following code snippet to the Main function in Program.cs. 
 ````csharp
-class Program
-{
-   static int Main(string[] args)
-   {
-      string startUrl = "www.google.com";
+    class Program
+    {
+        static int Main(string[] args)
+        {
+            string startUrl = "https://www.google.com/";
 
-      ChromelyConfiguration config = ChromelyConfiguration
-                                    .Create()
-                                    .WithCefAppArgs(args)
-                                    .WithCefHostSize(1000, 600)
-                                    .WithCefStartUrl(startUrl);
+            ChromelyConfiguration config = ChromelyConfiguration
+                                          .Create()
+                                          .WithAppArgs(args)
+                                          .WithHostSize(1000, 600)
+                                          // The single process should only be used for debugging purpose.
+                                          // For production, this should not be needed when the app is published 
 
-     var factory = WinapiHostFactory.Init();
-     using (var window = factory.CreateWindow(() => new CefGlueBrowserHost(config),
-           "chromely", constructionParams: new FrameWindowConstructionParams()))
-      {
-         window.SetSize(config.CefHostWidth, config.CefHostHeight);
-         window.CenterToScreen();
-         window.Show();
-         return new EventLoop().Run(window);
-     }
-  }
-}
+                                          // Alternate approach for multi-process, is to add a subprocess application
+                                          //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_sunprocess)
+                                          .WithCustomSetting(CefSettingKeys.SingleProcess, true)
+                                          .WithStartUrl(startUrl);
+
+            var factory = WinapiHostFactory.Init();
+            using (var window = factory.CreateWindow(() => new CefGlueBrowserHost(config),
+                  "chromely", constructionParams: new FrameWindowConstructionParams()))
+            {
+                window.SetSize(config.HostWidth, config.HostHeight);
+                window.CenterToScreen();
+                window.Show();
+                return new HostEventLoop().Run(window);
+            }
+        }
+    }
 - Creates Chromely window of size 1000 x 600 pixels.
 - Sets the window title to "chromely"
-- Sets start url to "www.google.com"
+- Sets start url to "https://www.google.com/"
 - Centers the window 
 ````
 
-7. Build the project.
-8. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
+11. Build the project.
+12. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
     * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
     * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
-9. Run the built exe file.
-10. If successful the following will be shown:
+13. Run the built dll file with F5 or "dotnet demo.dll"on cmd.
+14. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started.png)
 
+## Puplishing - Creating self-contained app
+1. Create .NET Core Console Application
