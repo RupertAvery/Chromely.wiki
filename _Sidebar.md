@@ -1,6 +1,7 @@
 **Chromely**
 
 * [Getting Started](Getting-Started)
+* [Loading Html](Loading-Html)
 * [Demos](Demos)
 * [Configuration](Configuration)
 * [Features](Features)
