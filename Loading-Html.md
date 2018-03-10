@@ -1,1 +1,1 @@
-Loading Html
+Start url can be set in 3 different ways: Using real website url, loading files with custom resource handling and using file protocol (file:///). 
