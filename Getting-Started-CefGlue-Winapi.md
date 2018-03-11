@@ -2,11 +2,11 @@
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
-4. Add Chromely.CefGlue.Winapi from [Nuget-beta](https://www.nuget.org/packages/Chromely.CefGlue.Winapi). (A warning may show, if this happens unload the project and reload.) 
+4. Add Chromely.CefGlue.Winapi from [Nuget-prelease](https://www.nuget.org/packages/Chromely.CefGlue.Winapi). (A warning may show, if this happens unload the project and reload.) 
   - Chromely.CefGlue.Winapi has following dependencies and should be verified
     * Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
     * Chromely.Unofficial.CefGlue.NetStd from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/).
-    * Chromely.Core from [Nuget- beta](https://www.nuget.org/packages/Chromely.Core)
+    * Chromely.Core from [Nuget- prelease](https://www.nuget.org/packages/Chromely.Core)
 5. Add the following code snippet to the Main function in Program.cs. 
 ````csharp
 class Program
