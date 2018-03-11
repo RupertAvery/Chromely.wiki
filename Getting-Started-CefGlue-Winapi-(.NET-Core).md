@@ -6,12 +6,14 @@
 ````csharp
 <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
 ````
-5. Add Chromely.Unofficial.CefGlue.NetStd from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
-6. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
-7. Add Chromely.CefGlue.Winapi.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries).
-8. Add Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.)
-9. After adding the dll references, a warning may show, if this happens unload the project and reload.
-10. Add the following code snippet to the Main function in Program.cs. 
+5. Add Chromely.CefGlue.Winapi from [Nuget-prelease](https://www.nuget.org/packages/Chromely.CefGlue.Winapi). (A warning may show, if this happens unload the project and reload.) 
+  - Chromely.CefGlue.Winapi has following dependencies and should be verified
+    * Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
+    * Chromely.Unofficial.CefGlue.NetStd from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/).
+    * Chromely.Core from [Nuget- prelease](https://www.nuget.org/packages/Chromely.Core)
+
+6. After adding the dll references, a warning may show, if this happens unload the project and reload.
+7. Add the following code snippet to the Main function in Program.cs. 
 ````csharp
     class Program
     {
@@ -48,12 +50,12 @@
 - Centers the window 
 ````
 
-11. Build the project.
-12. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
+8. Build the project.
+9. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
     * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
     * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
-13. Run the built dll file with F5 or "dotnet demo.dll"on cmd.
-14. If successful the following will be shown:
+10. Run the built dll file with F5 or "dotnet demo.dll"on cmd.
+11. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started.png)
 
 ## Puplishing - Creating self-contained app
