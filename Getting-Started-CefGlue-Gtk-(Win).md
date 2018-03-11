@@ -11,7 +11,7 @@ class Program
 {
    static int Main(string[] args)
    {
-      string startUrl = "www.google.com";
+      string startUrl = "https://google.com";
 
       ChromelyConfiguration config = ChromelyConfiguration
                                     .Create()
@@ -29,7 +29,7 @@ class Program
 }
 - Creates Chromely window of size 1000 x 600 pixels.
 - Sets the window title to "chromely"
-- Sets start url to "www.google.com"
+- Sets start url to "https://google.com"
 - Centers the window 
 ````
 
