@@ -2,11 +2,11 @@
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
-4. Add Chromely.CefSharp.Winapi from [Nuget-beta](https://www.nuget.org/packages/Chromely.CefSharp.Winapi). (A warning may show, if this happens unload the project and reload.) 
+4. Add Chromely.CefSharp.Winapi from [Nuget-prelease](https://www.nuget.org/packages/Chromely.CefSharp.Winapi). (A warning may show, if this happens unload the project and reload.) 
   - Chromely.CefSharp.Winapi has following dependencies and should be verified
     * Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
     * CefSharp.Common from [Nuget](https://www.nuget.org/packages/CefSharp.Common/).
-    * Chromely.Core from [Nuget- beta](https://www.nuget.org/packages/Chromely.Core)
+    * Chromely.Core from [Nuget- prelease](https://www.nuget.org/packages/Chromely.Core)
 
 5. Step 4 should add all the required CefSharp libraries and required Cef files.
    * If above is not done, try step 5 otherwise move to step 6.
