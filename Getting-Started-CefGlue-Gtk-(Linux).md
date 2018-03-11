@@ -1,1 +1,1 @@
-Coming soon!
+Please see [issue #4](https://github.com/mattkol/Chromely/issues/4).
