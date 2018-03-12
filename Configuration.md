@@ -31,7 +31,7 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
 
-#### How to additional CEF3 command line arguments
+#### How to add additional CEF3 command line arguments
 Both CefSharp and CefGlue will be launched with common command line arguments. Extra arguments can be added.
 
 ````csharp
@@ -44,7 +44,11 @@ ChromelyConfiguration config = ChromelyConfiguration
 ````
 
 #### How to add custom settings
-Both CefSharp and CefGlue will be launched with common setting properties. This can be overwritten by creating custom settings.
+Both CefSharp and CefGlue will be launched with common setting properties. This can be overwritten by creating custom settings. 
+
+This will require setting:
+- Key  - that can be found at - [CefSettingKeys](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/Helpers/CefHandlerKey.cs).
+- The value to be set. It can be actual value [bool, int, string], or string that is "parsable" to actual value.
 
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration
@@ -52,6 +56,22 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .....
                               .WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, full_path_to_subprocess)
                               .WithCustomSetting(CefSettingKeys.SingleProcess, true)
+                              ....
+````
+
+#### How to add custom handlers
+Both CefSharp and CefGlue come with few default handlers like [CefSharpContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefSharp.Winapi/Browser/Handlers/CefSharpContextMenuHandler.cs) for CefSharp, [CefGlueContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueContextMenuHandler.cs) for CefGllue. These handlers can be replaced with custom handlers and new one can be added. This is done via registering custom handling using RegisterCustomHandler.
+
+This will require setting:
+- Key  - that can be found at - [CefHandlerKey](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/Helpers/CefHandlerKey.cs).
+- The value to be set. This has to be valid handler class. It **MUST** inherit from CefSharp, CefGlue provided handler base classes or interfaces.
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration
+                              .Create()
+                              .....
+                              .RegisterCustomHandler(CefHandlerKey.ContextMenuHandler, typeof(NewCustomMenuHandlerClass))
+                              .RegisterCustomHandler(CefHandlerKey.DownloadHandler, typeof(NewDownloadHandlerClass))
                               ....
 ````
 
