@@ -8,13 +8,21 @@ HostWidth - Cef start width
 HostHeight -  Cef start height
 LogSeverity - Cef log severity
 LogFile - Cef log file
+PerformDependencyCheck - Cef dependency check flag
+Locale - Cef locale
 
 Use default logger or set a new one
 Use default IOC container or set a new one
-Registration of custom url schemes
+Use of default resource scheme handler
+Use of default url/http scheme handler
+Use of default JS handler (CefSharp only)
+Add/register custom command line arguments
+Add/register custom setting properties
+Registration of custom url/http schemes
 Registration of external url schemes
 Registration of custom scheme handlers
 Registration of custom Javascript objects
+Register custom message router handlers (CefGlue)
 ```
 [ChromelyConfiguration](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/ChromelyConfiguration.cs) is fluently set.
 Sample [Configuration](https://github.com/mattkol/Chromely/blob/master/src/Demos/Chromely.CefGlue.Winapi.Demo/Program.cs):
