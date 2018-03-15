@@ -55,7 +55,7 @@ ChromelyConfiguration config = ChromelyConfiguration
 Both CefSharp and CefGlue will be launched with common setting properties. This can be overwritten by creating custom settings. 
 
 This will require setting:
-- Key  - that can be found at - [CefSettingKeys](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/Helpers/CefHandlerKey.cs).
+- Key  - that can be found at - [CefSettingKeys](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/Helpers/CefSettingKeys.cs).
 - The value to be set. It can be actual value [bool, int, string], or string that is "parsable" to actual value.
 
 ````csharp
