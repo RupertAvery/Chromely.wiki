@@ -166,7 +166,7 @@ For more on generic message router handlers registration see - [Generic Message 
 
 One or more generic message router handlers can be registered with:
 
-**** If no object is registered, the default [Handler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueMessageRouterHandler.cs) will be used. 
+**** If no object is registered, the default [Handler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueMessageRouterHandler.cs) can always be used. 
 
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration()
