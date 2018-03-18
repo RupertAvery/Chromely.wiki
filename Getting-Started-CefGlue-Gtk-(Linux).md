@@ -1,7 +1,7 @@
 ### Creating .NET CefGlue Gtk Applications (64-bit)
 Note: Tested on Ubuntu 16.04.4 LTS
 
-#### On Windows
+## On Windows
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
@@ -54,13 +54,13 @@ Note that the app is set to run with the following assumptions:
 8. Build the project.
 9. Publish the project. Please see how to publish below. For this demo, publishing was done on Windows and files transferred to Ubuntu.
 
-#### On Linux (Ubuntu) with published self-contained .NET Core
+## On Linux (Ubuntu) with published self-contained .NET Core
 1. Ensure all folders and files have the right permissions.
 2. Check for missing libcef.so dependencies with:
    * **>> sudo ldd libcef.so**
    * For this test, found these missing: [Look for ==> not found]
-         *  libnss3.so, libnssutil3.so, libsmime3.so 
-         * and installed libnss3-dev
+         -  libnss3.so, libnssutil3.so, libsmime3.so 
+         - and installed libnss3-dev
     * **>> sudo apt-get install libnss3-dev**
        - https://github.com/electron/electron/pull/2382
     * Note: May not be the same issue everywhere.
@@ -74,17 +74,33 @@ Note that the app is set to run with the following assumptions:
 5. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started_gtk_linux.png)
 
-#### On Linux (Ubuntu) with built dlls
-This option will not be supported as there different issues that can arise depending on the Linux distro and what was previously installed and configured.
+## On Linux (Ubuntu) with built dlls
+**This option will not be supported as there are different issues that can arise depending on the Linux distro and what was previously installed and configured.**
 
 Some of the issues can be:
 
 1. Missing dependency libraries. One solution is described above (step 2).
 2. LoadLibrary errors - libcef.so library may not be in the right directory that **dotnet.exe** can find. One approach is to use directory mapping. Please [see sample](https://stackoverflow.com/questions/13428910/how-to-set-the-environmental-variable-ld-library-path-in-linux).
-3. Resource files may also require mapping. Please more info at CefGlue [Linux Support](https://bitbucket.org/xilium/xilium.cefglue/issues/108/linux-support).
+3. Resource files may also require mapping. Please see more info at CefGlue [Linux Support](https://bitbucket.org/xilium/xilium.cefglue/issues/108/linux-support).
 
-#### Not Working Yet
-The following items currently work on Windows but not on Linux yet. They will be revisited. Help/contribution will also be appreciated.
+
+## Puplishing - Creating self-contained app
+1. Add platform RuntimeIdentifiers flags in the project file.
+````csharp
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>netcoreapp2.0</TargetFramework>
+    <RuntimeIdentifiers>win10-x64;ubuntu.16.10-x64</RuntimeIdentifiers>
+    <Platforms>x64</Platforms>
+  </PropertyGroup>
+
+````
+2. Look for online help to create .NET Core self-contained apps if needed. An example can be found [here](https://blogs.msdn.microsoft.com/luisdem/2017/03/19/net-core-1-1-how-to-publish-a-self-contained-application/).
+3. See demo project [here](https://github.com/mattkol/Chromely/tree/master/src/Demos/Chromely.CefGlue.Gtk.Linux.Demo).
+4. See demo binaries [here](https://github.com/mattkol/Chromely/tree/master/Demos/GtkLinux). Would require Cef binaries to run. Please see step 3 (On Linux (Ubuntu) with published self-contained .NET Core) above.
+
+## Not Working Yet
+The following functions currently work on Windows but not on Linux yet. They will be revisited. Help/contribution will also be appreciated.
 
 1. The window resizing is not working yet. 
 2. The application icon is not properly set.
