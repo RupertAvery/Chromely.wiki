@@ -1,4 +1,7 @@
 ### Creating .NET CefGlue Gtk Applications (64-bit)
+Note: Tested on Ubuntu 16.04.4 LTS
+
+#### On Windows
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
@@ -18,7 +21,18 @@ class Program
                                     .WithHostTitle("chromely")
                                     .WithAppArgs(args)
                                     .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl);
+                                    .WithStartUrl(startUrl)
+
+                                     //Set multi-threaded_message_loop false
+                                     // only supported on windows
+                                     .WithCustomSetting(CefSettingKeys.MultiThreadedMessageLoop, false)
+                                     .WithCustomSetting(CefSettingKeys.SingleProcess, true)
+
+                                     .WithCommandLineArg("disable-gpu", "1")
+                                     .WithCommandLineArg("disable-gpu-compositing", "1")
+                                     .WithCommandLineArg("disable-smooth-scrolling", "1")
+                                     .WithCommandLineArg("no-sandbox", "1");
+
 
      var factory = WinapiHostFactory.Init();
      using (var app = new CefGlueBrowserHost(config))
@@ -32,12 +46,40 @@ class Program
 - Sets start url to "https://google.com"
 - Centers the window 
 ````
+Note that the app is set to run with the following assumptions:
+   * **Single process flag is true**
+   * **No sandbox**
+   * **Disabled gpu processing**
 
 8. Build the project.
-9. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (32-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
-    * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
-    * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
-10. Download gtk binaries from [Mono Project](http://www.mono-project.com/download/) and copy necessary files to the bin folder.
-11. Run the built exe file.
-12. If successful the following will be shown:
+9. Publish the project. Please see how to publish below. For this demo, publishing was done on Windows and files transferred to Ubuntu.
+
+#### On Linux (Ubuntu) with published self-contained .NET Core
+1. Ensure all folders and files have the right permissions.
+2. Check for missing libcef.so dependencies with:
+   * **>> sudo ldd libcef.so**
+   * For this test, found these missing: [Look for ==> not found]
+         *  libnss3.so, libnssutil3.so, libsmime3.so 
+         * and installed libnss3-dev
+    * **>> sudo apt-get install libnss3-dev**
+       - https://github.com/electron/electron/pull/2382
+    * Note: May not be the same issue everywhere.
+
+3. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
+    * Copy all files from /Release to the appropriate bin folder - where the project executable (cefglue_gtk_linux_demo) file is located.
+    * Copy all files from /Resources to appropriate bin folder - where the project executable (cefglue_gtk_linux_demo) file is located.
+4. To run the  executable file
+  *  **>> sudo chmod 755 ./cefglue_gtk_linux_demo**
+  *  **>> ./cefglue_gtk_linux_demo**
+5. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started_gtk_linux.png)
+
+#### On Linux (Ubuntu) with built dlls
+This option will not be supported as there different issues that can arise depending on the Linux distro and what was previously installed and configured.
+
+Some of the issues can be:
+
+1. Missing dependency libraries. One solution is described above (step 2).
+2. LoadLibrary errors - libcef.so library may not be in the right directory that **dotnet.exe** can find. One approach is to use directory mapping. Please [see sample](https://stackoverflow.com/questions/13428910/how-to-set-the-environmental-variable-ld-library-path-in-linux).
+3. Resource files may also require mapping. Please more info at CefGlue [Linux Support](https://bitbucket.org/xilium/xilium.cefglue/issues/108/linux-support).
+
