@@ -83,3 +83,8 @@ Some of the issues can be:
 2. LoadLibrary errors - libcef.so library may not be in the right directory that **dotnet.exe** can find. One approach is to use directory mapping. Please [see sample](https://stackoverflow.com/questions/13428910/how-to-set-the-environmental-variable-ld-library-path-in-linux).
 3. Resource files may also require mapping. Please more info at CefGlue [Linux Support](https://bitbucket.org/xilium/xilium.cefglue/issues/108/linux-support).
 
+#### Not Working Yet
+The following items currently work on Windows but not on Linux yet. They will be revisited. Help/contribution will also be appreciated.
+
+1. The window resizing is not working yet. 
+2. The application icon is not properly set.
