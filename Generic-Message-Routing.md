@@ -1,6 +1,8 @@
 **Applies Only to CefGlue apps**
 
-Cef/CefGlue IPC provides a generic implementation for routing asynchronous messages between Javascript running in the renderer process and .NET C# running in the browser process. This implementations are done internally by registering Javascript functions on the current window browser. These functions are cefQuery and cefQueryCancel.
+This is info about registering handlers for [Cef Generic Message Router](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-generic-message-router)
+
+Cef/CefGlue IPC provides a generic implementation for routing asynchronous messages between Javascript running in the renderer process and .NET C# running in the browser process. These implementations are done internally by registering Javascript functions on the current window browser. These functions are cefQuery and cefQueryCancel.
 
 The generic message router functions in UI are in the following formats:
 
