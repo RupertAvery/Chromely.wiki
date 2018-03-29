@@ -78,8 +78,11 @@ This will require setting:
 ChromelyConfiguration config = ChromelyConfiguration
                               .Create()
                               .....
-                              .RegisterCustomHandler(CefHandlerKey.ContextMenuHandler, typeof(NewCustomMenuHandlerClass))
-                              .RegisterCustomHandler(CefHandlerKey.DownloadHandler, typeof(NewDownloadHandlerClass))
+                             .RegisterCustomHandler(CefHandlerKey.LifeSpanHandler, typeof(CustomLifeSpanHandler))
+                             .RegisterCustomHandler(CefHandlerKey.LoadHandler, typeof(CustomLoadHandler))
+                             .RegisterCustomHandler(CefHandlerKey.RequestHandler, typeof(CustomRequestHandler))
+                             .RegisterCustomHandler(CefHandlerKey.DisplayHandler, typeof(CustomDisplayHandler))
+                             .RegisterCustomHandler(CefHandlerKey.ContextMenuHandler, typeof(CustomContextMenuHandler));
                               ....
 ````
 
