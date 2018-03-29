@@ -10,12 +10,16 @@ string startUrl = "https://google.com";
 
 // Options 2 - using local resource file handling with default local scheme handler 
 // Requires - (sample) UseDefaultResourceSchemeHandler("local", string.Empty)
+//            or register new resource scheme handler - RegisterSchemeHandler("local", string.Empty,  new CustomResourceHandler())
 string startUrl = "local://app/chromely.html";
 
 // Options 3 - using file protocol - using default scheme handler for Ajax/Http requests
+// Requires - (sample) UseDefaultResourceSchemeHandler("local", string.Empty)
+//            or register new resource handler - RegisterSchemeHandler("local", string.Empty,  new CustomResourceHandler())
 // Requires - (sample) UseDefaultHttpSchemeHandler("http", "chromely.com")
+//            or register new htpp scheme handler - RegisterSchemeHandler("htpp", "test.com",  new CustomHttpHandler())
 string appDirectory = AppDomain.CurrentDomain.BaseDirectory;
-string startUrl = string.Format("file:///{0}app/chromely_with_ajax.html", appDirectory);
+string startUrl = $"file:///{appDirectory}app/chromely_with_ajax.html";
  ````
 ### Real Website Url
 This will launch actual website url. This may not necessarily be commonly used as Chromely is focused on loading local HTML5 files for Single Page Applications. This url should also be of scheme and domain combination that is not registered as external url scheme. For external url scheme registration, please [see](https://github.com/mattkol/Chromely/wiki/External-Url-Registration).
