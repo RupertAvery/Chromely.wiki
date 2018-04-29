@@ -17,7 +17,7 @@
 
 * [Project Templates](Chromely-Angular-Template)
 * [CefGlue Angular](Chromely-Angular-CefGlue)
-* [CefSharp React](Chromely-React-CefSharp)
+* [CefSharp Angular](Chromely-Angular-CefSharp)
 * [CefGlue React](Chromely-React-CefGlue)
 * [CefSharp React](Chromely-React-CefSharp)
 * [CefGlue Vue](Chromely-Vue-CefGlue)
