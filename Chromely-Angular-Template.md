@@ -1,6 +1,6 @@
 Wiki coming soon!
 
-* [Please see Chromely Angular src](https://github.com/mattkol/Chromely/tree/master/angular)
+* [Please see Chromely Angular src](https://github.com/mattkol/Chromely/tree/master/angular-react-vue)
 
 ### Chromely Angular Demos 
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/angular/info.png)
