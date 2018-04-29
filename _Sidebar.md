@@ -19,3 +19,6 @@
 * [CefGlue Angular](Chromely-Angular-CefGlue)
 * [CefSharp React](Chromely-React-CefSharp)
 * [CefGlue React](Chromely-React-CefGlue)
+* [CefSharp React](Chromely-React-CefSharp)
+* [CefGlue Vue](Chromely-Vue-CefGlue)
+* [CefSharp Vue](Chromely-Vue-CefSharp)
