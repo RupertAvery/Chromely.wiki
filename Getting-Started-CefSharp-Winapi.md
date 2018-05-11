@@ -11,8 +11,8 @@
 5. Step 4 should add all the required CefSharp libraries and required Cef files.
    * If above is not done, try step 5 otherwise move to step 6.
 5. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 57 or above (64-bit). Chromium version must match CefSharp version installed in Step 4.
-    * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
-    * Copy all files from /Resources to appropriate bin folder - where the project exe file is located. 
+    * Copy all **files and folders** from /Release to the appropriate bin folder - where the project exe file is located.
+    * Copy all **files and folders** from /Resources to appropriate bin folder - where the project exe file is located. 
 6. You may have to Unload/Load project before CefSharp libraries can be visible as references in the project.
 7. Ensure Configuration is set at x64 as active platform. You may get an error: **"CefSharp.Common will work out of the box if you specify platform (x86 / x64)"** if this is not done.
 8. Add the following code snippet to the Main function in Program.cs. 
