@@ -40,8 +40,8 @@ class Program
 
 6. Build the project.
 7. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
-    * Copy all files from /Release to the appropriate bin folder - where the project exe file is located.
-    * Copy all files from /Resources to appropriate bin folder - where the project exe file is located.
+    * Copy all **files and folders** from /Release to the appropriate bin folder - where the project exe file is located.
+    * Copy all **files and folders** from /Resources to appropriate bin folder - where the project exe file is located.
 8. Run the built exe file.
 9. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started.png)
