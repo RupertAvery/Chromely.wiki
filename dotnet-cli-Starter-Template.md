@@ -1,0 +1,1 @@
+dotnet cli Starter Template
