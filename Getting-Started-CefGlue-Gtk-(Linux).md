@@ -68,6 +68,9 @@ Note that the app is set to run with the following assumptions:
 3. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
     * Copy all **files and folders** from /Release to the appropriate bin folder - where the project executable (cefglue_gtk_linux_demo) file is located.
     * Copy all **files and folders** from /Resources to appropriate bin folder - where the project executable (cefglue_gtk_linux_demo) file is located.
+
+     For more info on cef binaries files/folders layout, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
+
 4. To run the  executable file
   *  **>> sudo chmod 755 ./cefglue_gtk_linux_demo**
   *  **>> ./cefglue_gtk_linux_demo**
