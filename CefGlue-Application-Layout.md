@@ -9,9 +9,11 @@ After the project is built, to run successfully the Cef binaries need to be down
     For instance Chromely.Unofficial.CefGlue.NetStd is 64.0.3282.119 will require 
     cef_binary_3.3282.1741.gcd94615_windows64_minimal.
 
-    | Chromely.Unofficial.CefGlue.NetStd Version | Required Cef Binary Version |
-    | :---         | :--- |
-    | 64.0.3282.119    | 3.3282.1741.gcd94615 |
+     #### Versions Map
+    | Chromely.CefGlue.Winapi | Chromely.Unofficial.CefGlue.NetStd | Required Cef Binary |
+    | :---         | :---         | :--- |
+    | 64.0.0.0 | 64.0.3282.119    | 3.3282.1741.gcd94615 |
+    | 65.0.0.0 | 65.0.3325.181    | 3.3325.1751.ge5b78a5 |
 
 2.  * Copy all **files and folders** from /Release to the appropriate bin folder - where the project exe file is 
       located.
