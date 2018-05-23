@@ -20,7 +20,6 @@ class Program
                                     .WithHostSize(1000, 600)
                                     .WithStartUrl(startUrl);
 
-     var factory = WinapiHostFactory.Init();
      using (var app = new CefGlueBrowserHost(config))
     {
           return app.Run(args);
