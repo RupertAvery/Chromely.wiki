@@ -34,7 +34,6 @@ class Program
                                      .WithCommandLineArg("no-sandbox", "1");
 
 
-     var factory = WinapiHostFactory.Init();
      using (var app = new CefGlueBrowserHost(config))
     {
           return app.Run(args);
