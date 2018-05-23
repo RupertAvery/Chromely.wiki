@@ -39,7 +39,7 @@ class Program
 
      For more info on cef binaries files/folders layout, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
 
-10. Download gtk binaries from [Mono Project](http://www.mono-project.com/download/) and copy necessary files to the bin folder.
+10. **Download Mono - 32 bit** gtk binaries from [Mono Project](http://www.mono-project.com/download/) and copy necessary files to the bin folder.
 11. Run the built exe file.
 12. If successful the following will be shown:
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started_gtk.png)
