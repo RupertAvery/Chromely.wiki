@@ -8,6 +8,7 @@
 * [Infrastructure](Infrastructure)
 * [Restful Resources](Restful-Resources)
 * [Register Resource Assemblies](Register-Resource-Assemblies)
+* [Custom Local Resource Handling](Custom-Local-Resource-Handling)
 * [Custom Scheme Handling](Custom-Scheme-Handling)
 * [Expose .NET class to JavaScript](Expose-.NET-class-to-JavaScript)
 * [Generic Message Routing](Generic-Message-Routing)
