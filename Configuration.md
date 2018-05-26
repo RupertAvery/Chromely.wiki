@@ -18,6 +18,7 @@ Use of default url/http scheme handler
 Use of default JS handler (CefSharp only)
 Add/register custom command line arguments
 Add/register custom setting properties
+Registration of custom local resource handlers
 Registration of custom url/http schemes
 Registration of external url schemes
 Registration of custom scheme handlers
@@ -123,7 +124,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .....
 ````
 #### How to register custom url schemes
-Custom url schemes can be just custom (can be used as developer pleases) or custom external urls. External urls are urls opened by the default browser - externally to Chromely (e.g - www.google.com). 
+Custom url schemes can be just "custom" (can be used as developer pleases) or custom external urls. External urls are urls that can be opened by the default browser - externally to Chromely (e.g - www.google.com). 
 For more on external url registration see - [External Url Registration](https://github.com/mattkol/Chromely/wiki/External-Url-Registration).
 One or more custom url schemes can be registered with:
 
@@ -137,8 +138,33 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .RegisterExternaleUrlScheme("https", "https://github.com/mattkol/Chromely")
                               .....
 ````
+
+
+#### How to register custom local resource handlers
+For more on custom scheme handling registration see - [Custom Local Resource Handling](https://github.com/mattkol/Chromely/wiki/Custom-Local-Resource-Handling).
+
+Notes: 
+1. This controls how html and other files are loaded. See [Local Resource Loading with a Custom Scheme Handler](https://github.com/mattkol/Chromely/wiki/Loading-Html).
+2. Though they use same scheme handling base class, resource handling is different from scheme handling. 
+
+One or more custom local resource handlers can be registered with:
+
+````csharp
+ChromelyConfiguration config = ChromelyConfiguration()
+                              .Create()
+                              ....
+                              .RegisterSchemeHandler("local", string.Empty, new CefGlueResourceSchemeHandlerFactory())
+                              .RegisterSchemeHandler("myscheme", string.Empty, new CustomResourceSchemeHandlerFactory())
+                              .....
+
+````
+
 #### How to register custom scheme handlers
 For more on custom scheme handling registration see - [Custom Scheme Handling](https://github.com/mattkol/Chromely/wiki/Custom-Scheme-Handling).
+
+Notes: 
+1. This is for IPC.
+2. Though they use same scheme handling base class, scheme handling and resource handling are different. 
 
 One or more custom scheme handlers can be registered with:
 
@@ -146,7 +172,7 @@ One or more custom scheme handlers can be registered with:
 ChromelyConfiguration config = ChromelyConfiguration()
                               .Create()
                               ....
-                              .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory())
+                              .RegisterSchemeHandler("http", "chromely.com", new CefSharpHttpSchemeHandlerFactory())
                               .RegisterSchemeHandler("http", "chromely2.com", new CustomSchemeHandlerFactory())
                               .....
 ````
