@@ -1,0 +1,1 @@
+Custom Local Resource Handling
