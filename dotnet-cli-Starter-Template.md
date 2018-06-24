@@ -33,11 +33,7 @@ dotnet chromelycef.dll download v65 --cpu=x64 --dest="bin\Debug\netcoreapp2.1"
 
 5. **From Chromely.CefGlue.Winapi version 65 and upward, this should not be needed anymore. Unless step 4 fails.**
 
-Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
-    * Copy all **files and folders** from /Release to the appropriate bin folder - where the project exe file is located.
-    * Copy all **files and folders** from /Resources to appropriate bin folder - where the project exe file is located.
-  
-   For more info on cef binaries files/folders layout, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
+   If CEF binaries files/folders download is required, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
     
 6. Start application.
 ````csharp
