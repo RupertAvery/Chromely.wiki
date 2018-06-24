@@ -38,7 +38,7 @@ class Program
 - Centers the window 
 ````
 
-6. Build the project. Building the project also downloads the required CEF binaries.
+6. Build the project. From version 66 and above, building the project also downloads the required CEF binaries.
 7. **From Chromely.CefGlue.Winapi version 66 and upward, CEF binaries download is not required anymore.**
 
    If CEF binaries files/folders download is required, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
