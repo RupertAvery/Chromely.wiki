@@ -12,6 +12,7 @@
 * [Custom Scheme Handling](Custom-Scheme-Handling)
 * [Expose .NET class to JavaScript](Expose-.NET-class-to-JavaScript)
 * [Generic Message Routing](Generic-Message-Routing)
+* [Real-time with Websocket](Real-time-with-Websocket)
 * [External Url Registration](External-Url-Registration)
 
 **Angular - React - Vue**
