@@ -50,12 +50,10 @@
 - Centers the window 
 ````
 
-8. Build the project.
-9. Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
-    * Copy all **files and folders** from /Release to the appropriate bin folder - where the project exe file is located.
-    * Copy all **files and folders** from /Resources to appropriate bin folder - where the project exe file is located.
+8. Build the project. From version 66 and above, building the project also downloads the required CEF binaries.
+9. **From Chromely.CefGlue.Winapi version 66 and upward, CEF binaries download is not required anymore.**
 
-    For more info on cef binaries files/folders layout, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
+   If CEF binaries files/folders download is required, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
 
 10. Run the built dll file with F5 or "dotnet demo.dll"on cmd.
 11. If successful the following will be shown:
