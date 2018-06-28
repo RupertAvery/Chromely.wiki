@@ -2,7 +2,7 @@ Frame handling allows developers to have access to the application browser and f
 
 To do that easily, a static helper class is provided - [CefSharp FrameHanlder](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefSharp.Winapi/FrameHandler.cs) or [CefGlue FrameHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/FrameHandler.cs).
 
-There 3 main methods provided:
+There are 3 methods provided:
 * **GetMainFrame**
 * **GetFrame** - requires the name of the frame as parameter.
 * **GetBrowser**
