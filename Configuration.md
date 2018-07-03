@@ -16,6 +16,7 @@ Use default IOC container or set a new one
 Use of default resource scheme handler
 Use of default url/http scheme handler
 Use of default JS handler (CefSharp only)
+Use of default Websocket handler (CefGlue only)
 Add/register custom command line arguments
 Add/register custom setting properties
 Registration of custom local resource handlers
@@ -24,6 +25,7 @@ Registration of external url schemes
 Registration of custom scheme handlers
 Registration of custom Javascript objects
 Register custom message router handlers (CefGlue)
+Register custom Websocket handler (CefGlue)
 ```
 [ChromelyConfiguration](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/ChromelyConfiguration.cs) is fluently set.
 Sample [Configuration](https://github.com/mattkol/Chromely/blob/master/src/Demos/Chromely.CefGlue.Winapi.Demo/Program.cs):
@@ -40,7 +42,7 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .RegisterSchemeHandler("http", "chromely.com", new CefGlueSchemeHandlerFactory());
 ````
 
-#### How to add additional CEF3 command line arguments
+## How to add additional CEF3 command line arguments
 Both CefSharp and CefGlue will be launched with common command line arguments. Extra arguments can be added.
 
 ````csharp
@@ -52,7 +54,7 @@ ChromelyConfiguration config = ChromelyConfiguration
                               ....
 ````
 
-#### How to add custom settings
+## How to add custom settings
 Both CefSharp and CefGlue will be launched with common setting properties. This can be overwritten by creating custom settings. 
 
 This will require setting:
@@ -68,7 +70,7 @@ ChromelyConfiguration config = ChromelyConfiguration
                               ....
 ````
 
-#### How to add custom handlers
+## How to add custom handlers
 Both CefSharp and CefGlue come with few default handlers like [CefSharpContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefSharp.Winapi/Browser/Handlers/CefSharpContextMenuHandler.cs) for CefSharp, [CefGlueContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueContextMenuHandler.cs) for CefGllue. These handlers can be replaced with custom handlers and new one can be added. This is done via registering custom handling using RegisterCustomHandler.
 
 This will require setting:
@@ -87,7 +89,7 @@ ChromelyConfiguration config = ChromelyConfiguration
                               ....
 ````
 
-#### How to set new logger (or use default)
+## How to set new logger (or use default)
 Chromely provides a simple default logger. This can be set in the configuration. The default file can be changed and also if the logs can also be written to the console.
 
 ````csharp
@@ -107,7 +109,7 @@ ChromelyConfiguration config = ChromelyConfiguration
                               .WithLogger(logger)
                               ....
 ````
-#### How to set new IOC Container
+## How to set new IOC Container
 A new IOC container (of type [IChromelyContainer](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/IChromelyContainer.cs)) can be set prior to setting the configuration object or set passing via constructor (create). *** This must be done prior to other registrations otherwise the default container will kick in during these registrations and will be lost (invalid). ONLY one IOC container is required.
 
 ````csharp
@@ -123,7 +125,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .Create(newContainer)
                               .....
 ````
-#### How to register custom url schemes
+## How to register custom url schemes
 Custom url schemes can be just "custom" (can be used as developer pleases) or custom external urls. External urls are urls that can be opened by the default browser - externally to Chromely (e.g - www.google.com). 
 For more on external url registration see - [External Url Registration](https://github.com/mattkol/Chromely/wiki/External-Url-Registration).
 One or more custom url schemes can be registered with:
@@ -140,7 +142,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
 ````
 
 
-#### How to register custom local resource handlers
+## How to register custom local resource handlers
 For more on custom scheme handling registration see - [Custom Local Resource Handling](https://github.com/mattkol/Chromely/wiki/Custom-Local-Resource-Handling).
 
 Notes: 
@@ -159,7 +161,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
 
 ````
 
-#### How to register custom scheme handlers
+## How to register custom scheme handlers
 For more on custom scheme handling registration see - [Custom Scheme Handling](https://github.com/mattkol/Chromely/wiki/Custom-Scheme-Handling).
 
 Notes: 
@@ -176,7 +178,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .RegisterSchemeHandler("http", "chromely2.com", new CustomSchemeHandlerFactory())
                               .....
 ````
-#### How to register custom Javascript objects (Only CefSharp apps)
+## How to register custom Javascript objects (Only CefSharp apps)
 For more on custom Javascript objects registration see - [Custom Javascript Object](https://github.com/mattkol/Chromely/wiki/Custom-Javascript-Object).
 
 One or more custom Javascript objects can be registered with:
@@ -190,7 +192,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .....
 ````
 
-#### How to register generic message router handlers (Only CefGlue apps)
+## How to register generic message router handlers (Only CefGlue apps)
 For more on generic message router handlers registration see - [Generic Message Routing](https://github.com/mattkol/Chromely/wiki/Generic-Message-Routing).
 
 One or more generic message router handlers can be registered with:
@@ -204,4 +206,26 @@ ChromelyConfiguration config = ChromelyConfiguration()
                               .RegisterMessageRouterHandler(new NewMessageRouter());
                               .RegisterMessageRouterHandler(new NewMessageRouter2());
                               .....
+````
+
+
+## How to register Websocket handler (Only CefGlue apps)
+For more on Websocket see - [Real time with Websocket](https://github.com/mattkol/Chromely/wiki/Real-time-with-Websocket).
+
+**ONLY one** Websocket handler can be registered using either the default handler or registering a custom handler with:
+
+Using default:
+````csharp
+  ----
+  .UseDefaultWebsocketHandler(address: string.Empty, port: 8181, onloadstartserver: true);
+  ----
+````
+
+Register new handler:
+````csharp
+  ----
+  .RegisterWebsocketHandler(address: string.Empty, port: 8181, onloadstartserver: true, sockeHandler: new NewCustomWebsocketHandler);
+  ----
+
+- NewCustomWebsocketHandler must implement IChromelyWebsocketHandler interface.
 ````
