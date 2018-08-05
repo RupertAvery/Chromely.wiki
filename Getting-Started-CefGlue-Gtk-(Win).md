@@ -1,4 +1,7 @@
 ### Creating .NET CefGlue Gtk Applications (32-bit)
+**Note: Visual Studio 2017 is preferred.
+Recent older versions like 2015 should work too but not supported.**
+
 1. Create .NET Console Application
 2. Ensure that the build platform target is x86.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
