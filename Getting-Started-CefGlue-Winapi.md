@@ -1,4 +1,7 @@
 ### Creating .NET CefGlue Applications (64-bit)
+**Note: Visual Studio - 2017 is preferred for ease use of .NET Standard libraries.
+Recent older versions like 2015 should work too but not supported.**
+
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
