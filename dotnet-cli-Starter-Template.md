@@ -17,21 +17,21 @@ dotnet new chromelywin
 dotnet restore
 ````
 
-3. Build project.
+3. Get Cef binaries.
 ````csharp
-dotnet build
-````
-
-4. Get Cef binaries.
-````csharp
-dotnet chromelycef.dll download v65 --cpu=x64 --dest="bin\Debug\netcoreapp2.1"
+dotnet chromelycef.dll download v66 --cpu=x64 --dest="bin\Debug\netcoreapp2.1"
 
 [For more options of  chromelycef.dll use- 
    dotnet chromelycef.dll download -h
 ]
 ````
 
-5. **From Chromely.CefGlue.Winapi version 65 and upward, this should not be needed anymore. Unless step 4 fails.**
+4. Build project.
+````csharp
+dotnet build
+````
+
+5. **From Chromely.CefGlue.Winapi version 65 and upward, this should not be needed anymore. Unless step 3 fails.**
 
    If CEF binaries files/folders download is required, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
     
