@@ -10,6 +10,7 @@ LogSeverity - Cef log severity
 LogFile - Cef log file
 PerformDependencyCheck - Cef dependency check flag
 Locale - Cef locale
+DebuggingMode - (true or false) - To allow for DevTool to be launched at all times whether in debug mode or not. This is only valid if the default ContextMenu handler is used. If the default handler is overwritten this is no longer valid unless re-implemented.
 
 Use default logger or set a new one
 Use default IOC container or set a new one
