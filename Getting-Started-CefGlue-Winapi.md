@@ -8,8 +8,7 @@ Recent older versions like 2015 should work too but not supported.**
 4. Add Chromely.CefGlue.Winapi from [Nuget-prelease](https://www.nuget.org/packages/Chromely.CefGlue.Winapi). (A warning may show, if this happens unload the project and reload.) 
   - Chromely.CefGlue.Winapi has following dependencies and should be verified
     * Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
-    * Chromely.Unofficial.CefGlue.NetStd from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/).
-    * Chromely.Core from [Nuget- prelease](https://www.nuget.org/packages/Chromely.Core)
+    * Chromely.Core from [Nuget](https://www.nuget.org/packages/Chromely.Core)
 5. Add the following code snippet to the Main function in Program.cs. 
 ````csharp
 class Program
