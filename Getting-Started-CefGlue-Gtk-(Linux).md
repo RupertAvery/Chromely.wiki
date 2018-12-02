@@ -8,7 +8,7 @@ Note: Tested on Ubuntu 16.04.4 LTS
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
-4. Add Chromely.Unofficial.CefGlue.NetStd from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/). (A warning may show, if this happens unload the project and reload.) 
+4. Add Chromely.Unofficial.CefGlue.NetStd from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries) or  from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/). (A warning may show, if this happens unload the project and reload.) 
 5. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 6. Add Chromely.CefGlue.Gtk.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 7. Add the following code snippet to the Main function in Program.cs. 
