@@ -37,8 +37,8 @@ class Program
                                      .WithCommandLineArg("no-sandbox", "1");
 
 
-     using (var app = new CefGlueBrowserHost(config))
-    {
+     using (var app = new ChromelyApplication(config))
+     {
           return app.Run(args);
      }
   }
