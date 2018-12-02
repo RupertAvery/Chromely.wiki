@@ -23,8 +23,8 @@ class Program
                                     .WithHostSize(1000, 600)
                                     .WithStartUrl(startUrl);
 
-     using (var app = new CefGlueBrowserHost(config))
-    {
+     using (var app = new ChromelyApplication(config))
+     {
           return app.Run(args);
      }
   }
