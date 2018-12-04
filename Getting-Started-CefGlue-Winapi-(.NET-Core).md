@@ -70,7 +70,7 @@ The above description will create a SingleProcess chromium application. SinglePr
    // For production, this should not be needed when the app is published 
 
    // Alternate approach for multi-process, is to add a subprocess application
-   //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_sunprocess)
+   //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_subprocess)
    .WithCustomSetting(CefSettingKeys.SingleProcess, true)
 
 ````
