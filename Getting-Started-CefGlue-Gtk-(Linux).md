@@ -90,7 +90,19 @@ Some of the issues can be:
 
 
 ## Puplishing - Creating self-contained app
-1. Add platform RuntimeIdentifiers flags in the project file.
+The above description will create a SingleProcess chromium application. SingleProcess is not recommended for production for CEF3. To create production level app, the SingleProcess flag must be removed.
+
+1. Below must be commented out or removed:
+````csharp
+   // The single process should only be used for debugging purpose.
+   // For production, this should not be needed when the app is published 
+
+   // Alternate approach for multi-process, is to add a subprocess application
+   //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_subprocess)
+   .WithCustomSetting(CefSettingKeys.SingleProcess, true)
+
+````
+2. Add platform RuntimeIdentifiers flags in the project file.
 ````csharp
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -100,9 +112,9 @@ Some of the issues can be:
   </PropertyGroup>
 
 ````
-2. Look for online help to create .NET Core self-contained apps if needed. An example can be found [here](https://blogs.msdn.microsoft.com/luisdem/2017/03/19/net-core-1-1-how-to-publish-a-self-contained-application/).
-3. See demo project [here](https://github.com/mattkol/Chromely/tree/master/src/Demos/Chromely.CefGlue.Gtk.Linux.Demo).
-4. See demo binaries [here](https://github.com/mattkol/Chromely/tree/master/Demos/GtkLinux). Would require Cef binaries to run. Please see step 3 (On Linux (Ubuntu) with published self-contained .NET Core) above.
+3. Look for online help to create .NET Core self-contained apps if needed. An example can be found [here](https://blogs.msdn.microsoft.com/luisdem/2017/03/19/net-core-1-1-how-to-publish-a-self-contained-application/).
+4. See demo project [here](https://github.com/mattkol/Chromely/tree/master/src/Demos/Chromely.CefGlue.Gtk.Linux.Demo).
+5. See demo binaries [here](https://github.com/mattkol/Chromely/tree/master/Demos/GtkLinux). Would require Cef binaries to run. Please see step 3 (On Linux (Ubuntu) with published self-contained .NET Core) above.
 
 ## Not Working Yet
 The following functions currently work on Windows but not on Linux yet. They will be revisited. Help/contribution will also be appreciated.
