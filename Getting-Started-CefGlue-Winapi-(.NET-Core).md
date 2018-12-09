@@ -62,7 +62,7 @@ Recent older versions like 2015 should work too but not supported.**
 ## Puplishing - Creating self-contained app
 The above description will create a SingleProcess chromium application. SingleProcess is not recommended for production for CEF3. To create production level app, the SingleProcess flag must be removed.
 
-1. Below must be commented out or removed:
+1. Below must be commented out or removed:**Note that this only applies to v66 and lower**
 ````csharp
    // The single process should only be used for debugging purpose.
    // For production, this should not be needed when the app is published 
