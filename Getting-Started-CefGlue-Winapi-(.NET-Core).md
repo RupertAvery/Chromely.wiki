@@ -23,27 +23,24 @@ Recent older versions like 2015 should work too but not supported.**
         {
             string startUrl = "https://www.google.com/";
 
-            ChromelyConfiguration config = ChromelyConfiguration
-                                          .Create()
-                                          .WithAppArgs(args)
-                                          .WithHostSize(1000, 600)
-                                          // The single process should only be used for debugging purpose.
-                                          // For production, this should not be needed when the app is published 
+            var config = ChromelyConfiguration
+                             .Create()
+                             .WithHostMode(WindowState.Normal, true)
+                             .WithHostTitle("chromely")
+                             .WithHostIconFile("chromely.ico")
+                             .WithAppArgs(args)
+                             .WithHostSize(1000, 600)
+                              // The single process should only be used for debugging purpose.
+                              // For production, this should not be needed when the app is published 
 
-                                          // Alternate approach for multi-process, is to add a subprocess application
-                                          //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_sunprocess)
-                                          .WithCustomSetting(CefSettingKeys.SingleProcess, true)
-                                          .WithStartUrl(startUrl);
+                              // Alternate approach for multi-process, is to add a subprocess application
+                              //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_subprocess)
+                              .WithStartUrl(startUrl);
 
-            var factory = WinapiHostFactory.Init();
-            using (var window = factory.CreateWindow(() => new CefGlueBrowserHost(config),
-                  "chromely", constructionParams: new FrameWindowConstructionParams()))
-            {
-                window.SetSize(config.HostWidth, config.HostHeight);
-                window.CenterToScreen();
-                window.Show();
-                return new EventLoop().Run(window);
-            }
+          using (var window = new CefGlueBrowserWindow(config))
+          {
+            return window.Run(args);
+          }
         }
     }
 - Creates Chromely window of size 1000 x 600 pixels.
