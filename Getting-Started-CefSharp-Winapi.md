@@ -19,6 +19,8 @@ Recent older versions like 2015 should work too but not supported.**
 6. You may have to Unload/Load project before CefSharp libraries can be visible as references in the project.
 7. Ensure Configuration is set at x64 as active platform. You may get an error: **"CefSharp.Common will work out of the box if you specify platform (x86 / x64)"** if this is not done.
 8. Add the following code snippet to the Main function in Program.cs. 
+
+**Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
 ````csharp
 class Program
 {
@@ -28,19 +30,17 @@ class Program
 
       ChromelyConfiguration config = ChromelyConfiguration
                                     .Create()
-                                    .WithAppArgs(args)
+                                    .WithHostMode(WindowState.Normal, true)
+                                    .WithHostTitle("chromely")
+                                    .WithHostIconFile("chromely.ico")
+                                    .WitAppArgs(args)
                                     .WithHostSize(1000, 600)
                                     .WithStartUrl(startUrl);
 
-     var factory = WinapiHostFactory.Init();
-     using (var window = factory.CreateWindow(() => new CefSharpBrowserHost(config),
-           "chromely", constructionParams: new FrameWindowConstructionParams()))
+      using (var window = new CefSharpBrowserWindow(config))
       {
-         window.SetSize(config.HostWidth, config.HostHeight);
-         window.CenterToScreen();
-         window.Show();
-         return new EventLoop().Run(window);
-     }
+         return window.Run(args);
+      }
   }
 }
 - Creates Chromely window of size 1000 x 600 pixels.
