@@ -14,19 +14,21 @@ class Program
 {
    static int Main(string[] args)
    {
-      string startUrl = "https://google.com";
+      var startUrl = "https://google.com";
 
-      ChromelyConfiguration config = ChromelyConfiguration
-                                    .Create()
-                                    .WithHostTitle("chromely")
-                                    .WithAppArgs(args)
-                                    .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl);
+      var config = ChromelyConfiguration
+                      .Create()
+                      .WithHostMode(WindowState.Normal, true)
+                      .WithHostTitle("chromely")
+                      .WithHostIconFile("chromely.ico")
+                      .WitAppArgs(args)
+                      .WithHostSize(1000, 600)
+                      .WithStartUrl(startUrl);
 
-     using (var app = new CefGlueBrowserWindow(config))
-     {
-          return app.Run(args);
-     }
+      using (var window = new CefGlueBrowserWindow(config))
+      {
+         return window.Run(args);
+      }
   }
 }
 - Creates Chromely window of size 1000 x 600 pixels.
