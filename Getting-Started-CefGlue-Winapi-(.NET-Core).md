@@ -16,6 +16,8 @@ Recent older versions like 2015 should work too but not supported.**
 
 6. After adding the dll references, a warning may show, if this happens unload the project and reload.
 7. Add the following code snippet to the Main function in Program.cs. 
+
+**Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
 ````csharp
     class Program
     {
