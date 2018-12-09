@@ -13,13 +13,13 @@ class Program
 {
    static int Main(string[] args)
    {
-      string startUrl = "https://google.com";
+      var startUrl = "https://google.com";
 
-      ChromelyConfiguration config = ChromelyConfiguration
-                                    .Create()
-                                    .WitAppArgs(args)
-                                    .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl);
+      var config = ChromelyConfiguration
+                     .Create()
+                     .WitAppArgs(args)
+                     .WithHostSize(1000, 600)
+                     .WithStartUrl(startUrl);
 
      var factory = WinapiHostFactory.Init();
      using (var window = factory.CreateWindow(() => new CefGlueBrowserHost(config),
@@ -45,16 +45,16 @@ class Program
 {
    static int Main(string[] args)
    {
-      string startUrl = "https://google.com";
+      var startUrl = "https://google.com";
 
-      ChromelyConfiguration config = ChromelyConfiguration
-                                    .Create()
-                                    .WithHostMode(WindowState.Normal, true)
-                                    .WithHostTitle("chromely")
-                                    .WithHostIconFile("chromely.ico")
-                                    .WitAppArgs(args)
-                                    .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl);
+      var config = ChromelyConfiguration
+                      .Create()
+                      .WithHostMode(WindowState.Normal, true)
+                      .WithHostTitle("chromely")
+                      .WithHostIconFile("chromely.ico")
+                      .WitAppArgs(args)
+                      .WithHostSize(1000, 600)
+                      .WithStartUrl(startUrl);
 
       using (var window = new CefGlueBrowserWindow(config))
       {
@@ -75,13 +75,13 @@ class Program
 {
    static int Main(string[] args)
    {
-      string startUrl = "https://google.com";
+      var startUrl = "https://google.com";
 
-      ChromelyConfiguration config = ChromelyConfiguration
-                                    .Create()
-                                    .WithAppArgs(args)
-                                    .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl);
+      var config = ChromelyConfiguration
+                     .Create()
+                     .WithAppArgs(args)
+                     .WithHostSize(1000, 600)
+                     .WithStartUrl(startUrl);
 
      var factory = WinapiHostFactory.Init();
      using (var window = factory.CreateWindow(() => new CefSharpBrowserHost(config),
@@ -108,16 +108,16 @@ class Program
 {
    static int Main(string[] args)
    {
-      string startUrl = "https://google.com";
+      var startUrl = "https://google.com";
 
-      ChromelyConfiguration config = ChromelyConfiguration
-                                    .Create()
-                                    .WithHostMode(WindowState.Normal, true)
-                                    .WithHostTitle("chromely")
-                                    .WithHostIconFile("chromely.ico")
-                                    .WitAppArgs(args)
-                                    .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl);
+      var config = ChromelyConfiguration
+                      .Create()
+                      .WithHostMode(WindowState.Normal, true)
+                      .WithHostTitle("chromely")
+                      .WithHostIconFile("chromely.ico")
+                      .WitAppArgs(args)
+                      .WithHostSize(1000, 600)
+                      .WithStartUrl(startUrl);
 
       using (var window = new CefSharpBrowserWindow(config))
       {
