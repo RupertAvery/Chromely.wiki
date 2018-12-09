@@ -10,6 +10,8 @@ Recent older versions like 2015 should work too but not supported.**
     * Winapi from [Nuget](https://www.nuget.org/packages/WinApi). (Ensure minimum of 4.0 version is installed that was released for .NET Standard.) 
     * Chromely.Core from [Nuget](https://www.nuget.org/packages/Chromely.Core)
 5. Add the following code snippet to the Main function in Program.cs. 
+
+**Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
 ````csharp
 class Program
 {
@@ -19,19 +21,17 @@ class Program
 
       ChromelyConfiguration config = ChromelyConfiguration
                                     .Create()
+                                    .WithHostMode(WindowState.Normal, true)
+                                    .WithHostTitle("chromely")
+                                    .WithHostIconFile("chromely.ico")
                                     .WitAppArgs(args)
                                     .WithHostSize(1000, 600)
                                     .WithStartUrl(startUrl);
 
-     var factory = WinapiHostFactory.Init();
-     using (var window = factory.CreateWindow(() => new CefGlueBrowserHost(config),
-           "chromely", constructionParams: new FrameWindowConstructionParams()))
+      using (var window = new CefSharpBrowserWindow(config))
       {
-         window.SetSize(config.HostWidth, config.HostHeight);
-         window.CenterToScreen();
-         window.Show();
-         return new EventLoop().Run(window);
-     }
+         return window.Run(args);
+      }
   }
 }
 - Creates Chromely window of size 1000 x 600 pixels.
