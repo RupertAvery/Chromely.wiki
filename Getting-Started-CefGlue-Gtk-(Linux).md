@@ -34,6 +34,10 @@ class Program
                       .WithCommandLineArg("disable-smooth-scrolling", "1")
                       .WithCommandLineArg("no-sandbox", "1")
 
+                       // Set multi-threaded_message_loop false
+                       // only supported on windows
+                      .WithCustomSetting(CefSettingKeys.MultiThreadedMessageLoop, false)
+
                        // .NET Core may not run in debug mode without publishing to exe
                        // To overcome that, a subprocess need to be set.
                        //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_subprocess)
