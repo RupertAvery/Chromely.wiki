@@ -32,10 +32,9 @@ Recent older versions like 2015 should work too but not supported.**
                              .WithHostIconFile("chromely.ico")
                              .WithAppArgs(args)
                              .WithHostSize(1000, 600)
-                              // The single process should only be used for debugging purpose.
-                              // For production, this should not be needed when the app is published 
 
-                              // Alternate approach for multi-process, is to add a subprocess application
+                              // .NET Core may not run in debug mode without publishing to exe
+                              // To overcome that, a subprocess need to be set.
                               //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_subprocess)
                               .WithStartUrl(startUrl);
 
