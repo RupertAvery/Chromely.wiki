@@ -86,7 +86,6 @@ The above description will create a SingleProcess chromium application. SinglePr
 ````
 3. Look for online help to create .NET Core self-contained apps if needed. An example can be found [here](https://blogs.msdn.microsoft.com/luisdem/2017/03/19/net-core-1-1-how-to-publish-a-self-contained-application/).
 4. See demo project [here](https://github.com/mattkol/Chromely/tree/master/src/Demos/Chromely.CefGlue.Winapi.netCoreDemo).
-5. See demo binaries [here](https://github.com/mattkol/Chromely/tree/master/Demos/CefGlue_netCore_win10-x64). Would require Cef binaries to run. Please see step 12 above.
 
 ## How to Hide .NET Core Console
 Launching the app using published self-contained exe will also launch the console window. One way to stop this is to use EDITBIN.EXE tool.
