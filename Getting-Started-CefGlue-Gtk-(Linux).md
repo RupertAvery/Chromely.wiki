@@ -12,35 +12,38 @@ Note: Tested on Ubuntu 16.04.4 LTS
 5. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 6. Add Chromely.CefGlue.Gtk.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 7. Add the following code snippet to the Main function in Program.cs. 
+
+**Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
 ````csharp
 class Program
 {
    static int Main(string[] args)
    {
-      string startUrl = "https://google.com";
+      var startUrl = "https://google.com";
 
-      ChromelyConfiguration config = ChromelyConfiguration
-                                    .Create()
-                                    .WithHostTitle("chromely")
-                                    .WithAppArgs(args)
-                                    .WithHostSize(1000, 600)
-                                    .WithStartUrl(startUrl)
+      var config = ChromelyConfiguration
+                      .Create()
+                      .WithHostMode(WindowState.Normal, true)
+                      .WithHostTitle("chromely")
+                      .WithHostIconFile("chromely.ico")
+                      .WitAppArgs(args)
+                      .WithHostSize(1000, 600)
 
-                                     //Set multi-threaded_message_loop false
-                                     // only supported on windows
-                                     .WithCustomSetting(CefSettingKeys.MultiThreadedMessageLoop, false)
-                                     .WithCustomSetting(CefSettingKeys.SingleProcess, true)
+                      .WithCommandLineArg("disable-gpu", "1")
+                      .WithCommandLineArg("disable-gpu-compositing", "1")
+                      .WithCommandLineArg("disable-smooth-scrolling", "1")
+                      .WithCommandLineArg("no-sandbox", "1")
 
-                                     .WithCommandLineArg("disable-gpu", "1")
-                                     .WithCommandLineArg("disable-gpu-compositing", "1")
-                                     .WithCommandLineArg("disable-smooth-scrolling", "1")
-                                     .WithCommandLineArg("no-sandbox", "1");
+                       // .NET Core may not run in debug mode without publishing to exe
+                       // To overcome that, a subprocess need to be set.
+                       //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_subprocess)
+                       .WithStartUrl(startUrl);
 
 
-     using (var app = new CefGlueBrowserWindow(config))
-     {
-          return app.Run(args);
-     }
+      using (var window = new CefGlueBrowserWindow(config))
+      {
+         return window.Run(args);
+      }
   }
 }
 - Creates Chromely window of size 1000 x 600 pixels.
@@ -49,7 +52,6 @@ class Program
 - Centers the window 
 ````
 Note that the app is set to run with the following assumptions:
-   * **Single process flag is true**
    * **No sandbox**
    * **Disabled gpu processing**
 
@@ -92,7 +94,7 @@ Some of the issues can be:
 ## Puplishing - Creating self-contained app
 The above description will create a SingleProcess chromium application. SingleProcess is not recommended for production for CEF3. To create production level app, the SingleProcess flag must be removed.
 
-1. Below must be commented out or removed:
+1. Below must be commented out or removed: **Note that this only applies to v66 and lower**.
 ````csharp
    // The single process should only be used for debugging purpose.
    // For production, this should not be needed when the app is published 
