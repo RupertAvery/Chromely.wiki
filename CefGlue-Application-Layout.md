@@ -15,6 +15,7 @@ Note: This description is for 64-bit. The guide will also work for 32-bit - the 
     | 64.0.0.0 | 64.0.3282.119    | 3.3282.1741.gcd94615 |
     | 65.0.0.0 | 65.0.3325.181    | 3.3325.1751.ge5b78a5 |
     | 66.0.0.0 | 66.0.3359.117    | 3.3359.1772.gd1df190 |
+    | 68.0.0.0 | 68.0.3440.84     | 3.3440.1805.gbe070f9 |
 
 2.  * Copy all **files and folders** from /Release to the appropriate bin folder - where the project exe file is 
       located.
