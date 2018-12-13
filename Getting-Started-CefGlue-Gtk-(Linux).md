@@ -8,10 +8,9 @@ Note: Tested on Ubuntu 16.04.4 LTS
 1. Create .NET Console Application
 2. Ensure that the build platform target is x64.
 3. From project property, change "Console Application"" to "Windows Application" [Project -> Properties -> Application -> Output type: "Windows Application"].
-4. Add Chromely.Unofficial.CefGlue.NetStd from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries) or  from [Nuget](https://www.nuget.org/packages/Chromely.Unofficial.CefGlue.NetStd/). (A warning may show, if this happens unload the project and reload.) 
-5. Add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
-6. Add Chromely.CefGlue.Gtk.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
-7. Add the following code snippet to the Main function in Program.cs. 
+4. Add Chromely.CefGlue.Gtk.dll from [Nuget](https://www.nuget.org/packages/Chromely.CefGlue.Gtk/68.0.0-beta01) or [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
+5. If nuget package is not used in 4, add Chromely.Core.dll from [Binaries Folder]
+6. Add the following code snippet to the Main function in Program.cs. 
 
 **Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
 ````csharp
@@ -59,8 +58,8 @@ Note that the app is set to run with the following assumptions:
    * **No sandbox**
    * **Disabled gpu processing**
 
-8. Build the project.
-9. Publish the project. Please see how to publish below. For this demo, publishing was done on Windows and files transferred to Ubuntu.
+7. Build the project.
+8. Publish the project. Please see how to publish below. For this demo, publishing was done on Windows and files transferred to Ubuntu.
 
 ## On Linux (Ubuntu) with published self-contained .NET Core
 1. Ensure all folders and files have the right permissions.
