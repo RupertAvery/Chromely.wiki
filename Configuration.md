@@ -156,8 +156,8 @@ One or more custom local resource handlers can be registered with:
 ChromelyConfiguration config = ChromelyConfiguration()
                               .Create()
                               ....
-                              .RegisterSchemeHandler("local", string.Empty, new CefGlueResourceSchemeHandlerFactory())
-                              .RegisterSchemeHandler("myscheme", string.Empty, new CustomResourceSchemeHandlerFactory())
+                              .RegisterSchemeHandler("local", string.Empty, new CustomChromelySchemeHandler1())
+                              .RegisterSchemeHandler("myscheme", string.Empty, new CustomChromelySchemeHandler2())
                               .....
 
 ````
