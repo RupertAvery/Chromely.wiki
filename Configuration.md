@@ -1,13 +1,16 @@
-##### Table of Contents  
-[Introduction](#introduction) 
-[Basic Usage](#basicusage)  
-[Introduction](#introduction)
-[Introduction](#introduction)
-[Introduction](#introduction)
-[Introduction](#introduction)
-[Introduction](#introduction)
-[Introduction](#introduction)
- 
+- [Introduction](#introduction)
+- [Basic Usage](#basic-usage)
+- [How to set new IOC Container](#how-to-set-new-ioc-container)
+- [How to set new logger (or use default)](#how-to-set-new-logger--or-use-default-)
+- [How to add additional CEF3 command line arguments](#how-to-add-additional-cef3-command-line-arguments)
+- [How to add custom settings](#how-to-add-custom-settings)
+- [How to add custom handlers](#how-to-add-custom-handlers)
+- [How to register custom url schemes](#how-to-register-custom-url-schemes)
+- [How to register custom local resource handlers](#how-to-register-custom-local-resource-handlers)
+- [How to register custom scheme handlers](#how-to-register-custom-scheme-handlers)
+- [How to register custom Javascript objects (Only CefSharp apps)](#how-to-register-custom-javascript-objects--only-cefsharp-apps-)
+- [How to register generic message router handlers (Only CefGlue apps)](#how-to-register-generic-message-router-handlers--only-cefglue-apps-)
+- [How to register Websocket handler (Only CefGlue apps)](#how-to-register-websocket-handler--only-cefglue-apps-)
 
 
 <a name="introduction"/>
@@ -16,14 +19,36 @@
 
 Most required CEF/Chromely configuration is done via [ChromelyConfiguration](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/ChromelyConfiguration.cs) class. [ChromelyConfiguration](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/ChromelyConfiguration.cs) provides default values that can be used as-is or with new properties set. 
 
-The following properties and functionalities are set:
+**The following properties are set:**
     
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Property        | Description          |
+| ------------- |:-------------|
+| AppArgs      | CEF app arguments |
+| StartUrl     | CEF start url     |
+| HostWidth | CEF host start width      |
+| HostHeight | CEF host start height      |
+|LogSeverity | CEF log severity|
+|LogFile | CEF log file|
+|PerformDependencyCheck | CEF dependency check flag|
+|Locale | CEF locale|
+|DebuggingMode - (true or false) | To allow for DevTool to be launched at all times whether in debug mode or not. This is only valid if the default ContextMenu handler is used. If the default handler is overwritten this is no longer valid unless re-implemented.|
 
+**The following handlers are set:**<br>
+Use default logger or set a new one <br>
+Use default IOC container or set a new one<br>
+Use of default resource scheme handler<br>
+Use of default url/http scheme handler<br>
+Use of default JS handler (CefSharp only)<br>
+Use of default Websocket handler (CefGlue only)<br>
+Add/register custom command line arguments<br>
+Add/register custom setting properties<br>
+Registration of custom local resource handlers<br>
+Registration of custom url/http schemes<br>
+Registration of external url schemes<br>
+Registration of custom scheme handlers<br>
+Registration of custom Javascript objects<br>
+Register custom message router handlers (CefGlue)<br>
+Register custom Websocket handler (CefGlue)<br>
 
 <a name="basicusage"/>
 
