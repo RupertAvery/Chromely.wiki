@@ -1,5 +1,5 @@
 ### Requirements
-To run the \ChromelyReactCefSharp demo application, the following are required:
+To run the ChromelyReactCefSharp demo application, the following are required:
 * Visual Studio 2017 is preferred. Recent older versions like 2015 should work too but not supported.
 * Node.js (npm) installed on your system.
 
