@@ -7,11 +7,11 @@ To run the ChromelyReactCefSharp demo application, the following are required:
 1. Dowload the [Chromely Angular, React, Vue SPA apps templates and samples
 ](https://github.com/chromelyapps/angular-react-vue)
 2. Within the src folder you can find the different demo applications.
-3. Browse to `\ChromelyReactCefSharp\reactapp\` with your favourite command line terminal.
+3. Browse to `ChromelyReactCefSharp\reactapp\` with your favourite command line terminal.
 4. Run `npm install`
 5. After npm is ready and has installed all dependencies you can open up Visual Studio.
 6. Ensure that the build platform target is x64.
-7. Finally set the \ChromelyReactCefSharp project as the main startup project. You can achieve this by right clicking on the project and choose `Set as StartUp Project`
+7. Finally set the ChromelyReactCefSharp project as the main startup project. You can achieve this by right clicking on the project and choose `Set as StartUp Project`
 8. You are now ready to build/debug the demo application.
 
 ### Demo Screenshots
