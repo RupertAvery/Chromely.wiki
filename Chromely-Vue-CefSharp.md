@@ -4,7 +4,7 @@ To run the ChromelyVueCefSharp demo application, the following are required:
 * Node.js (npm) installed on your system.
 
 ### Setup Instructions
-1. Dowload the [Chromely Angular, React, Vue SPA apps templates and samples
+1. Download the [Chromely Angular, React, Vue SPA apps templates and samples
 ](https://github.com/chromelyapps/angular-react-vue)
 2. Within the src folder you can find the different demo applications.
 3. Browse to `ChromelyVueCefSharp\vueapp\` with your favourite command line terminal.
