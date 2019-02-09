@@ -11,10 +11,8 @@ To run the ChromelyAngularCefGlue demo application, the following are required:
 4. Run `npm install`
 5. After npm is ready and has installed all dependencies you can open up Visual Studio.
 6. Ensure that the build platform target is x64.
-7. Set the ChromelyAngularCefGlue project as the main startup project. You can achieve this by right clicking on the project and choose `Set as StartUp Project`
-8. Build the solution, this will create the necessary directory structure for the next step.
-9. Because this demo is running on CefGlue version 64.0.0.0, you will need to download and add the CEF binaries yourself. See [CefGlue Application Layout](https://github.com/chromelyapps/Chromely/wiki/CefGlue-Application-Layout)
-10. After the previous step you are now ready to build/debug the demo application.
+7. Finally set the ChromelyAngularCefGlue project as the main startup project. You can achieve this by right clicking on the project and choose `Set as StartUp Project`
+8. You are now ready to build/debug the demo application.
 
 ### Demo Screenshots
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/angular/info.png)
