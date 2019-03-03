@@ -1,5 +1,7 @@
 ### Note
-Build and run any of the demo projects @ [demos](https://github.com/mattkol/Chromely/tree/master/src/Demos). 
+All the demo files can be found at [chromelyapps/demo-projects](https://github.com/chromelyapps/demo-projects). These are ready to build and should run right out of the box*.
+
+*Getting the Chromely Apps (Angular, React & Vue) demos to run requires additional steps, which can be found at [Chromely Apps](https://github.com/chromelyapps/Chromely/wiki/Chromely-Apps). 
 
 #### Chromely Demo Screenshots
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/CefSharp/chromely_cefsharp_home.png)
