@@ -9,7 +9,7 @@ With Chromely you can build Single Page Application (SPA) HTML5 desktop apps wit
 | Vue | In development | [View Documentation](https://github.com/chromelyapps/Chromely/wiki/Chromely-Vue-CefSharp) |
 
 
-Demo files can be found at [Chromely Angular, React, Vue SPA apps templates and samples](https://github.com/mattkol/Chromely/tree/master/angular-react-vue)
+Demo files can be found at [chromelyapps/demo-projects](https://github.com/chromelyapps/demo-projects/tree/master/angular-react-vue)
 
 ### Screenshots
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/angular/info.png)
