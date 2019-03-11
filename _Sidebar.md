@@ -13,7 +13,7 @@
 * [Expose .NET class to JavaScript](Expose-.NET-class-to-JavaScript)
 * [Generic Message Routing](Generic-Message-Routing)
 * [Real-time with Websocket](Real-time-with-Websocket)
-* [Frame Handling](Frame-Handling)
+* [JavaScript Execution](Frame-Handling)
 * [External Url Registration](External-Url-Registration)
 * [DevTool](DevTool)
 
