@@ -25,7 +25,7 @@ class Program
                       .WithHostMode(WindowState.Normal, true)
                       .WithHostTitle("chromely")
                       .WithHostIconFile("chromely.ico")
-                      .WitAppArgs(args)
+                      .WithAppArgs(args)
                       .WithHostSize(1000, 600)
 
                       .WithCommandLineArg("disable-gpu", "1")
