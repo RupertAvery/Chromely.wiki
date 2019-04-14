@@ -53,7 +53,13 @@ Recent older versions like 2015 should work too but not supported.**
 8. Build the project. From version 66 and above, building the project also downloads the required CEF binaries.
 9. **From Chromely.CefGlue.Winapi version 66 and upward, CEF binaries download is not required anymore. Only valid for nuget packages**
 
-   If CEF binaries files/folders download is required, please check - [CefGlue Application Layout](CefGlue-Application-Layout).
+     - Note: .NET Core sometimes gives a **"An attempt was made to load a program with an incorrect format."**. This is a 
+      bug due to .NET and .NET Core build processes not picking the appropriate CPU. If this happens a manual CEF binaries 
+      download is required.
+
+    - If CEF binaries files/folders download is required, please try either of these two options- 
+         * [Cef Binaries Downloader](https://github.com/chromelyapps/cef-binaries-downloader).
+        * [CefGlue Application Layout](CefGlue-Application-Layout).
 
 10. Run the built dll file with F5 or "dotnet demo.dll"on cmd.
 11. If successful the following will be shown:
