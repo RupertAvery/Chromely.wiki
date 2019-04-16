@@ -22,7 +22,7 @@ where IsExternal determines whether it is custom scheme or an external scheme.
 ````
 
 #### Custom Url Scheme
-This is left to the developer to decide what it could be used for. There is really no example to show this, how [external urls are used can be useful](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/CefWebRequestHandler.cs).
+This is left to the developer to decide what it could be used for. 
 
 A custom url scheme is registered in [ChromelyConfiguration](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/ChromelyConfiguration.cs).
 
