@@ -38,7 +38,7 @@ Recent older versions like 2015 should work too but not supported.**
                               //.WithCustomSetting(CefSettingKeys.BrowserSubprocessPath, path_to_subprocess)
                               .WithStartUrl(startUrl);
 
-          using (var window = new CefGlueBrowserWindow(config))
+          using (var window = ChromelyWindow.Create(config))
           {
             return window.Run(args);
           }
