@@ -9,7 +9,7 @@ Note: This description is for 64-bit. The guide will also work for 32-bit - the 
     For instance Chromely.Unofficial.CefGlue.NetStd is 64.0.3282.119 will require 
     cef_binary_3.3282.1741.gcd94615_windows64_minimal.
 
-     #### Versions Map
+     #### Versions Map prior to Chromely v4, Chromium v70
     | Chromely.CefGlue.Winapi | Chromely.Unofficial.CefGlue.NetStd | Required Cef Binary |
     | :---         | :---         | :--- |
     | 64.0.0.0 | 64.0.3282.119    | 3.3282.1741.gcd94615 |
@@ -17,7 +17,7 @@ Note: This description is for 64-bit. The guide will also work for 32-bit - the 
     | 66.0.0.0 | 66.0.3359.117    | 3.3359.1772.gd1df190 |
     | 68.0.0.0 | 68.0.3440.84     | 3.3440.1805.gbe070f9 |
 
-     #### Versions Map
+     #### Versions Map from Chromely v4, Chromium v70
     | Chromely.CefGlue| Chromely.Unofficial.CefGlue.NetStd | Required Cef Binary |
     | :---         | :---         | :--- |
     | 4.0.70.* | 70.0.3538.102 | 3.3538.1852.gcb937fc |
