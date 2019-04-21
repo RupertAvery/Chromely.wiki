@@ -2,7 +2,7 @@
 
 Note: This description is for 64-bit. The guide will also work for 32-bit - the right binaries need to be downloaded.
 
-**For CefGlue apps built with version 66 and above, CEF binaries download is not required anymore, if nuget package is used. If download is still required, please follow these steps.**
+**For CefGlue apps built with version 66 and above, CEF binaries download is not required anymore, if nuget package is used. From Chromely v4, Chromium v70 a runtime download option is available. If download is still required, please follow these steps.**
 
 1.  Get Cef binaries from [download page](http://opensource.spotify.com/cefbuilds/index.html). Base Chromium version 59 or 
     above (64-bit) with version matching Chromely.Unofficial.CefGlue.NetStd installed.
