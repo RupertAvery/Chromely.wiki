@@ -1,6 +1,6 @@
 # Chromely v4 - Please Note!
 
-### Creating browser window with CefGlue prio to version 71
+### Creating browser window with CefGlue prio to version 70
 ````csharp
 class Program
 {
@@ -15,7 +15,7 @@ class Program
 }
 ````
 
-### Creating browser window with CefGlue from version 71
+### Creating browser window with CefGlue from version 70
 
 ````csharp
 class Program
