@@ -13,7 +13,7 @@
 * [Expose .NET class to JavaScript](Expose-.NET-class-to-JavaScript)
 * [Generic Message Routing](Generic-Message-Routing)
 * [Real-time with Websocket](Real-time-with-Websocket)
-* [JavaScript Execution](Frame-Handling)
+* [JavaScript Execution](https://github.com/chromelyapps/Chromely/wiki/JavaScript-Execution)
 * [External Url Registration](External-Url-Registration)
 * [DevTool](DevTool)
 
