@@ -23,7 +23,7 @@ For Chromely CefGlue message routing, the following must be done:
 - Add appropriate cefQuery Javascript function in the UI.
 
 #### Register Message Router Handler
-To use the [default handler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueMessageRouterHandler.cs) nothing needs to be done. To register a new handler please check [Configuration](https://github.com/mattkol/Chromely/wiki/Configuration).
+To use the [default handler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue/Browser/Handlers/CefGlueMessageRouterHandler.cs) nothing needs to be done. To register a new handler please check [Configuration](https://github.com/mattkol/Chromely/wiki/Configuration).
 
 Chromely default message route handling only implements cefQuery. To implement cefQueryCancel a new handler must be implemented and registered.
 
