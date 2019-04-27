@@ -130,7 +130,7 @@ ChromelyConfiguration config = ChromelyConfiguration
 ````
 
 ## How to add custom handlers
-Both CefSharp and CefGlue come with few default handlers like [CefSharpContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefSharp.Winapi/Browser/Handlers/CefSharpContextMenuHandler.cs) for CefSharp, [CefGlueContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueContextMenuHandler.cs) for CefGllue. These handlers can be replaced with custom handlers and new one can be added. This is done via registering custom handling using RegisterCustomHandler.
+Both CefSharp and CefGlue come with few default handlers like [CefSharpContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefSharp.Winapi/Browser/Handlers/CefSharpContextMenuHandler.cs) for CefSharp, [CefGlueContextMenuHandler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue/Browser/Handlers/CefGlueContextMenuHandler.cs) for CefGllue. These handlers can be replaced with custom handlers and new one can be added. This is done via registering custom handling using RegisterCustomHandler.
 
 This will require setting:
 - Key  - that can be found at - [CefHandlerKey](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/Helpers/CefHandlerKey.cs).
@@ -202,7 +202,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
 ````
 
 ## How to register custom Javascript objects (Only CefSharp apps)
-For more on custom Javascript objects registration see - [Custom Javascript Object](https://github.com/mattkol/Chromely/wiki/Custom-Javascript-Object).
+For more on custom Javascript objects registration see - [Custom Javascript Object](https://github.com/chromelyapps/Chromely/wiki/Expose-.NET-class-to-JavaScript).
 
 One or more custom Javascript objects can be registered with:
 
@@ -220,7 +220,7 @@ For more on generic message router handlers registration see - [Generic Message 
 
 One or more generic message router handlers can be registered with:
 
-**** If no object is registered, the default [Handler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueMessageRouterHandler.cs) can always be used. 
+**** If no object is registered, the default [Handler](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue/Browser/Handlers/CefGlueMessageRouterHandler.cs) can always be used. 
 
 ````csharp
 ChromelyConfiguration config = ChromelyConfiguration()
