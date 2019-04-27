@@ -37,7 +37,7 @@ ChromelyConfiguration config = ChromelyConfiguration()
 
 #### External Url Scheme
 
-An external url is used to launch a url/website in an external browser. As the examples below, both www.google.com and https://github.com/mattkol/Chromely will be launched in an external default browser. [See how this is done.](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/CefWebRequestHandler.cs).
+An external url is used to launch a url/website in an external browser. As the examples below, both www.google.com and https://github.com/mattkol/Chromely will be launched in an external default browser. 
 
 A custom external url scheme is registered in [ChromelyConfiguration](https://github.com/mattkol/Chromely/blob/master/src/Chromely.Core/ChromelyConfiguration.cs).
 
