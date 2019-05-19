@@ -12,7 +12,7 @@ A custom scheme handler would require:
 To register a custom scheme handler please check - [Configuration](https://github.com/mattkol/Chromely/wiki/Configuration).
 
 #### CefGlue Default Scheme Handler
-The custom scheme handler is located [here](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue.Winapi/Browser/Handlers/CefGlueHttpSchemeHandler.cs).
+The custom scheme handler is located [here](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefGlue/Browser/Handlers/CefGlueHttpSchemeHandler.cs).
 
 #### CefSharp Default Scheme Handler
 The custom scheme handler is located [here](https://github.com/mattkol/Chromely/blob/master/src/Chromely.CefSharp.Winapi/Browser/Handlers/CefSharpHttpSchemeHandler.cs).
