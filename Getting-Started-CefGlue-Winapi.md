@@ -11,7 +11,7 @@ Recent older versions like 2015 should work too but not supported.**
     * Chromely.Core from [Nuget](https://www.nuget.org/packages/Chromely.Core)
 5. Add the following code snippet to the Main function in Program.cs. 
 
-**Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
+**Notes on Upgrade to CefGlue version 70 and CefSharp version 71 (Chromely v4)** - Please [see](https://github.com/chromelyapps/Chromely/wiki/Upgrade-to-CefGlue-v70-and-CefSharp-v71).
 ````csharp
 class Program
 {
