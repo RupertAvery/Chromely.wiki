@@ -3,6 +3,7 @@
 ##### Table of Contents  
 [ConverseTek](#conversetek)  
 [Single Executable File](#singleexecutablefile)  
+[Chromely.Mvc](#chromelymvc)
 
 <a name="conversetek"/>
 
@@ -22,3 +23,20 @@ How to build  small Chromely "single executable" that downloads "Cef" and "CefSh
 [Chromely Small Single Executable](https://github.com/pkudrel/ChromelySmallSingleExecutable). [**Cef binaries downloads on first app launch.**]
 
 **Thanks to [@pkudrel](https://github.com/pkudrel) for sharing this.**
+
+<a name="chromelymvc"/>
+
+## Chromely.Mvc
+
+[Chromely.Mvc](https://github.com/RupertAvery/Chromely.Mvc) is an add-on to Chromely that allows you to create controllers using ASP.NET MVC convention.
+
+* Use MVC's convention-based approach to writing and wiring up controllers.
+* Use .NET Core's built-in `IServiceCollection` for dependency injection.
+* Constructor and property injection on controller classes.
+* Controller classes are transient services - created for each request.
+* Annotate Controller action methods with `HttpGet`, `HttpPost`, etc.
+* Model binding, so you can create your action methods like this:
+
+```
+public IEnumerable<WeatherData> GetWeatherForecast(DateTime date, string location)
+```
