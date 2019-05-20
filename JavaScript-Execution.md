@@ -30,7 +30,7 @@ To get the frame name, the developer will have to declare that in the **iframe**
 IFrame frame = FrameHandler.GetFrame(frameName);
 frame.ExecuteJavaScript(script, null, 0);
 ````
-For demo please see [CefSharp Apps](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/Chromely.CefSharp.Winapi.Demo/Controllers/ExecuteJavaScriptDemoController.cs) and [CefGlue Apps](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/Chromely.CefGlue.Winapi.Demo/Controllers/ExecuteJavaScriptDemoController.cs).
+For demo please see [CefSharp JavaScript](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/Chromely.CefSharp.Winapi.Demo/app/pages/javascriptdemo.html) | [CefSharp Controller](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/Chromely.CefSharp.Winapi.Demo/Controllers/ExecuteJavaScriptDemoController.cs) and [CefGlue JavaScript](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/Chromely.CefGlue.Winapi.Demo/app/pages/javascriptdemo.html) | [CefGlue Controller](https://github.com/chromelyapps/demo-projects/blob/master/regular-chromely/Chromely.CefGlue.Winapi.Demo/Controllers/ExecuteJavaScriptDemoController.cs).
 
 Demo Page:
 ![](https://github.com/chromelyapps/Chromely/blob/master/Screenshots/executejavascript.png)
