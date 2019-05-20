@@ -17,7 +17,7 @@ Recent older versions like 2015 should work too but not supported.**
 6. After adding the dll references, a warning may show, if this happens unload the project and reload.
 7. Add the following code snippet to the Main function in Program.cs. 
 
-**Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
+**Notes on Upgrade to CefGlue version 70 and CefSharp version 71 (Chromely v4)** - Please [see](https://github.com/chromelyapps/Chromely/wiki/Upgrade-to-CefGlue-v70-and-CefSharp-v71).
 ````csharp
     class Program
     {
@@ -66,8 +66,6 @@ Recent older versions like 2015 should work too but not supported.**
 ![](https://github.com/mattkol/Chromely/blob/master/Screenshots/getting_started.png)
 
 ## Puplishing - Creating self-contained app
-The above description will create a SingleProcess chromium application. SingleProcess is not recommended for production for CEF3. To create production level app, the SingleProcess flag must be removed.
-
 1. Below must be commented out or removed:**Note that this only applies to v66 and lower**
 ````csharp
    // The single process should only be used for debugging purpose.
