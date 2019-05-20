@@ -12,7 +12,7 @@ Note: Tested on Ubuntu 16.04.4 LTS
 5. If nuget package is not used in 4, add Chromely.Core.dll from [Binaries Folder]
 6. Add the following code snippet to the Main function in Program.cs. 
 
-**Notes on Upgrade to CefGlue version 68 and CefSharp version 67** - Please [see](https://github.com/mattkol/Chromely/wiki/Upgrade-to-CefGlue-v68-and-CefSharp-v67).
+**Notes on Upgrade to CefGlue version 70 and CefSharp version 71 (Chromely v4)** - Please [see](https://github.com/chromelyapps/Chromely/wiki/Upgrade-to-CefGlue-v70-and-CefSharp-v71).
 ````csharp
 class Program
 {
