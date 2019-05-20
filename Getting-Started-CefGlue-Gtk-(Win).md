@@ -8,6 +8,8 @@ Recent older versions like 2015 should work too but not supported.**
 4. Add Chromely.CefGlue.Gtk.dll from [Nuget](https://www.nuget.org/packages/Chromely.CefGlue.Gtk/68.0.0-beta01) or [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 5. If nuget package is not used in 4, add Chromely.Core.dll from [Binaries Folder](https://github.com/mattkol/Chromely/tree/master/binaries). 
 6. Add the following code snippet to the Main function in Program.cs. 
+
+**Notes on Upgrade to CefGlue version 70 and CefSharp version 71 (Chromely v4)** - Please [see](https://github.com/chromelyapps/Chromely/wiki/Upgrade-to-CefGlue-v70-and-CefSharp-v71).
 ````csharp
 class Program
 {
